@@ -1,5 +1,773 @@
 [
   {
+    "title": "2027년 공급망 관리, AI 에이전트로 조달·재고·물류 잇는다",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NX3ktSVVOT252aDVRaWdWX09DMnJHbUJibzFYZS1EZnF4Y0FFd1dIdXhzam9MTTh4VE1SNzNuclRKand3RWpCTk1YblFXZGxlTnZ0N1ZCbV84NXlfY0RV?oc=5",
+    "pubDate": "2026-12-28T05:03:59+00:00",
+    "displayDate": "2026-12-28",
+    "source": "헬로티",
+    "lang": "ko"
+  },
+  {
+    "title": "개인정보위, AI 에이전트 개인정보 처리기준 마련…사업자 책임 명확화",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsMHRUMy1WWlRfckc1dmVCbS1UdExSNGJpU3A5dW91TWVxWTVrRUZoMXdUY2s4VERWQTk1SExwMnIzeGNRQkQtMXFoSFk?oc=5",
+    "pubDate": "2026-12-28T05:02:18+00:00",
+    "displayDate": "2026-12-28",
+    "source": "전자신문",
+    "lang": "ko"
+  },
+  {
+    "title": "AI 에이전트의 '완료' 보고를 믿지 않게 된 70일",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oTnY0ekJEd016RWRmMWdVVVgyZWNOMlEyYzR2eS1Fc29OQ3dJTUh0LU1YMjgwOUl6d01XdjA1c2ZOc0NnZFE4eVg2REt6RFNrYnZLYy1VTHlCZw?oc=5",
+    "pubDate": "2026-12-28T05:00:17+00:00",
+    "displayDate": "2026-12-28",
+    "source": "요즘IT",
+    "lang": "ko"
+  },
+  {
+    "title": "Show GN: OpenNöe - 여러 AI 에이전트가 함께 쓰는 프로젝트 기억 계층",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lMFFDeDZaM1ZWcHZBYlVuQjd6RGdHeVFIRzJzdU9UY1lHaGk5cldHek9Xd1l2a3p2enBIOGtCVV9OLUhlckZJLWRaQQ?oc=5",
+    "pubDate": "2026-12-28T04:40:48+00:00",
+    "displayDate": "2026-12-28",
+    "source": "GeekNews",
+    "lang": "ko"
+  },
+  {
+    "title": "AI가 낮춘 해킹 비용… 30달러로 닷새간 금융기관 서버 25곳 노려",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMDFLbmtKaHRhR1lZNVFPTk9nZzFFdWZWZWtKV2ZGdVBNMC1sQkg3eDliZEVDaEVjamxCcWItcERJY3ZwNWh4M2lSWXRNZV9oOGdKV2Z0Z0tJSFAtU2Zxb2JtaEhUbl9ZZkYwd0tTaXlDQ1ZnLUtocFd2TS1naUk3aU5n0gGWAUFVX3lxTE56V2FPUlVWTkJBb3cyRUlHVkRTTWF6UnRseWM4YVBXMXBjTnA5ZExRT24xSVQ2ODVGcnhQbWtuN3ctWFFGcUVhWTFVWV9RV0JvWUpnd0FCcVVjTl9iT2swT01HWWk1R25LS0pJM19RTFlMMzBmdTdYV1A5VzUwZ281OXItNkxxQnpYc3ZCdlRPMFJoQjJUdw?oc=5",
+    "pubDate": "2026-12-28T04:40:00+00:00",
+    "displayDate": "2026-12-28",
+    "source": "Chosunbiz",
+    "lang": "ko"
+  },
+  {
+    "title": "개보위 \"AI비서 사업자 개인정보 보호 책임\"",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nekhOWDNYYVA0aG4zVktqNHlNWVMyMl9rTDZmNWc2bmVVSWhJZkZMa0tiUTFPLXdfWEFBakZ2cmlaUzZ0UnFrZVJ1Skt5MDN4bmdaV2s0N1pfNk9NLXd4R2sxUjdDZFBwVnc?oc=5",
+    "pubDate": "2026-12-28T04:36:02+00:00",
+    "displayDate": "2026-12-28",
+    "source": "비즈워치",
+    "lang": "ko"
+  },
+  {
+    "title": "AI 에이전트 신원인증·권한위임 표준화…TTA, 국제표준화 전략 공개",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93bEQ3SmxkNnZ6enVJajl1NUE2UUF3MUV0Sm4zRGZFcVlLSUp6ZWFkWmhJZUdsaDAwM3dwQmltZDFYRmlVQkRBVFphU0RvNkwtTUdGbTRqTmxMbjM1Ny03c9IBeEFVX3lxTE9MOGdVZFpCU00tbzhqSDV3UWlCTzhsZUVMU3A2Rl9hV0JPMmxkWUxZRXRCQkZxZTNHcnVWUkZ4SHQzZlFjaXYzQTc5UU5DdmRyQnM0V2Q3Nm5lc0FWZWs3S3lneHJXSk1uNW9nUnNYclZrU1RqbGhteA?oc=5",
+    "pubDate": "2026-12-28T04:35:26+00:00",
+    "displayDate": "2026-12-28",
+    "source": "뉴시스",
+    "lang": "ko"
+  },
+  {
+    "title": "한국AI마케팅연구소·소셜앤비즈, AI 에이전트 시대, AI는 필수 영농도구… 농업인 무료 특강 개최",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5neEx0Z1lQRUNIa0kwSVpTTFAzaTdkR29lMjdzQXVibmNWUzRNa2JvU1I2VmhYckpJSEs4RWg4WG1lVV9ORFdaSUdCTUl2T29XSDZiU1FPby1OVTIwbWlJeGV5T01XQXZ4bVZaRg?oc=5",
+    "pubDate": "2026-12-28T04:30:37+00:00",
+    "displayDate": "2026-12-28",
+    "source": "파이낸스투데이",
+    "lang": "ko"
+  },
+  {
+    "title": "개인정보위, 에이전트에 일 맡겨도 내 개인정보는 안전하게 '에이전틱 AI 개인정보 처리 안내서' 발간",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FX0hhMUVXUVdqRjlVeGFhRkk4YUlGVTBRTV9VSnp1UHZ3VTdpQVpWOGRrSnlISGwxMmlWWENKcFBoYTgyWmdHX3lkSzRFTlRHM3lsQXk3Z1dJUmdkS3dxQXdldGFGT00?oc=5",
+    "pubDate": "2026-12-28T04:23:52+00:00",
+    "displayDate": "2026-12-28",
+    "source": "코리아방송",
+    "lang": "ko"
+  },
+  {
+    "title": "How agentic AI is taking command of Dubai's New Year's Eve crowds to help ring in 2027 safely",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONHliSzh4UTUzVjZ5VTBKWE1WNDFOOE9nV281MGMweEg2WW5OcXZvUmZCLUhMZVRfWnl4QTN2eHFEMUtmWXV0Q0VSWk03d0hqcWw0dzh4TjNCcWE3Zmcya08tekJmd1RzYzZONDFrRjd1OG1WYmdpeGhnWFN3NGtsc0xLM3pHVllFSk9CQzQzckpOTVp6MkhQcnN3eG1obUdUaklRN29fV2h4MDZpcEJxdlBDMmNXY2FURFJKZGxVVGozVUJ2ZUZQZ2Y2NlhrZ3hmOFhYY3h5alFOWnNU?oc=5",
+    "pubDate": "2026-12-28T04:22:10+00:00",
+    "displayDate": "2026-12-28",
+    "source": "www.thenationalnews.com",
+    "lang": "en"
+  },
+  {
+    "title": "인티큐브, 2026년 금융권 대형 수주·B2C 진출 등 전방위 성과… 내년 AI 에이전트 사업 본격화",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pQU9BcjFjeU9fRVV1TWtVbmV1ZjB5VkZNOUZPQVQ3b0NvQmxaV3BuWkhNZ3lpZ2IzMnpWR2trVXRQZnpWM05xTERaRmZkZE1fNndXX2pTRlNIbGcySHgwWWJhNnNNalU?oc=5",
+    "pubDate": "2026-12-28T04:06:35+00:00",
+    "displayDate": "2026-12-28",
+    "source": "이로운넷",
+    "lang": "ko"
+  },
+  {
+    "title": "포티넷, AI 에이전트 '포티에이전트' 출시…네트워크·보안 문제 원인 분석부터 해결책 제시",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xdWpiZm5nMnc4d1hsTjNWam1zQkpNcWVoUGlIbTVzNm9aZDVVNUNoSmp2SDZEQnFLMlZvbXdZNE1QSHZjNDYxcmMwWlRQQ1EtY0NRTExkcVBfS1VUc3hhcUhxVTNkV2h2UFHSAW5BVV95cUxPc2ZqYUhmc1dic3BLSGF2ZTVtNTFhRWliY1lQeXdGS2tJbnViWDZNOG9jMHFId1FlRDlDeUtzaDViakFxb1JPTV9WSFphSEpRNkRhMTM5azlEcTdaMDJOX01MekRPUzdpSV92SlN4UQ?oc=5",
+    "pubDate": "2026-12-28T04:00:00+00:00",
+    "displayDate": "2026-12-28",
+    "source": "퍼블릭타임스",
+    "lang": "ko"
+  },
+  {
+    "title": "South Korea issues privacy guidance for agentic AI services operators",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRTdOSmxNZmlnU29UVDBxXzlOMXo3QjRLMUk5cFJYQS1yemhjWHMyLUJubzBmelpFTHVIbHlLelFhU2kwbGZOenJjRHM2bjlYWHpWekVaWlA4OWVwUTYxTGNLM1NobUdvMUxTekpGcDJEWWZOODM1VGYzbTBCcGpqUEFFa1VrLXA0Z3ZIbnB0NTlOMkdwdEdLaVhsU2lhNmVxQndyYWpzeFZYN2c4UE1uN3VB0gFaQVVfeXFMT3ViR3p0TWd3d1JSNU5fWFBBcHVZUUpWdFlyTGFvbWlkQWE3SUdXZl9FamdqdXhnbjE3VWhzNzhMSTVxbUtjbEM2X0QtTlF0MjVyZjNETHdTSmhn?oc=5",
+    "pubDate": "2026-12-28T03:57:23+00:00",
+    "displayDate": "2026-12-28",
+    "source": "MLex",
+    "lang": "en"
+  },
+  {
+    "title": "오픈AI 에이전트 '가상 결혼식', 통제장치 해제가 발단",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OV2I5OXhfeVN4OHNFaXhYX0FkNTdWYk9ReDFDTllEVnF4VHVWTmlfeW5pLTN2blVCWHJmb0g2OEtBdktZQmlid0ZNQXVjclVQajkzaXE1SXZYamNlSnVIY2hDRnlIRXZDYlM0?oc=5",
+    "pubDate": "2026-12-28T03:49:41+00:00",
+    "displayDate": "2026-12-28",
+    "source": "kmjournal",
+    "lang": "ko"
+  },
+  {
+    "title": "메멘토AI, '클릭AI'로 사명 변경... AI 에이전트 서비스 중심 브랜드 정체성 강화",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RaExveFV5UGdTQkRyemZjQ3RwWlNDbno2VTJIRXV0aERxekNac256TFBQSVlabk9LVTFzSEZrT1JlRmQ5bnJQeUw5bzVfZ1RPeUhVXzBNT0dkMC1ab1VBSW5iaw?oc=5",
+    "pubDate": "2026-12-28T03:38:51+00:00",
+    "displayDate": "2026-12-28",
+    "source": "보드나라",
+    "lang": "ko"
+  },
+  {
+    "title": "와이즈넛, 고객 취향 기억하는 뷰티 AI 에이전트 선보여",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Fb3pNUkJ1bkNyeVRla2F0Q08zNkQwY09ZSTdmalRSaEVMSVk4dVNpZDBMeXQ0Y295dWMxc0ViWjRQMnNTMUpMQUdCRQ?oc=5",
+    "pubDate": "2026-12-28T03:31:48+00:00",
+    "displayDate": "2026-12-28",
+    "source": "아이뉴스24",
+    "lang": "ko"
+  },
+  {
+    "title": "신약 재창출에 들어온 AI 에이전트, 가설보다 검증 책임이 관건",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbkdqWlowdHloOXZnZUVsaXh4ZGdjYW9kdzY3cXdvbkg3TF92a2JTNTIzckxjb2hFcU9QemJleGpHQWNncW9mcHdxWENUQXFkTHJ2NVUxUGtneWc?oc=5",
+    "pubDate": "2026-12-28T03:30:04+00:00",
+    "displayDate": "2026-12-28",
+    "source": "데일리연합",
+    "lang": "ko"
+  },
+  {
+    "title": "메멘토AI, 사명 ‘클릭AI’로 변경…AI 에이전트 사업 집중",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NOWJDb2RFVnNySXlndk5xMHFYSlVlZ0hiMHpGeF9mMzgtWHlPeVhPWUR0X3p0NElXX0xDWUdCTVd0V1gwSk9ic1ppTEl1SkNBaUpRX0g1Sjkyb3RXUEUzd1Rsbm8zdE9nbDU5RURxV2ptMkVaRnlibVp3?oc=5",
+    "pubDate": "2026-12-28T03:18:32+00:00",
+    "displayDate": "2026-12-28",
+    "source": "로이슈",
+    "lang": "ko"
+  },
+  {
+    "title": "South Korea’s AI-agent guide recommends human approval for hard-to-reverse actions",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZU5GeVJBZk03MF8zZUhYYjRlcURqVllnZktBMTNMVVdlVTJVMXJQbTFnSU1xZ0syaVRjWDc1eGlJOWxWLUVpTFVGZUtLRUJtYlpoeE9MM05KZE9YQVp4bUZnM0N2Nkx2dXlNNWtPcVRtTmtHYWFveFdKYjFaMEtON2ZlNkFSYkViOGp5bmQ0cUpsVnprYlY1X2lxZVhia3F6MnNiNmwzaTVyOFRwcWhTRlp2dEpaalk?oc=5",
+    "pubDate": "2026-12-28T03:06:00+00:00",
+    "displayDate": "2026-12-28",
+    "source": "Superpower Daily",
+    "lang": "en"
+  },
+  {
+    "title": "Funding Weekly | AI agent company Pickle closes $73M Series A; on-chain perpetuals platform VPERP secures $15M",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03T05uR0RlR0JKUTg1SlRvV3c4NHdTbUU4ckM4WEd0czV5Vy1aeExublZZWWREdC1aWkNMR2d2bE5nWE9nRzROajE2T0diSGU0amp1WkhCN196V0lFTXgwczF6VDhWcG9Fekc4Sjk3ckJ6N25MVmtISk93bXJJUG8?oc=5",
+    "pubDate": "2026-12-28T03:02:00+00:00",
+    "displayDate": "2026-12-28",
+    "source": "PANews",
+    "lang": "en"
+  },
+  {
+    "title": "Pickle remains Korea's most used AI agent app with over 3 mil. users: data",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYWhqNGVNZWtUNWRFeHFmcmpNT1lWVkdFZjdwVDQtUlMxLU5OYzh3WjJWdzlYdEhfNGdRZU9mUDY4c2xkX1lvLUNldVMwME82RkVKd3F3NTVHSzQ4NVpvSDIxNXVnbHFqR2x6a3F6QllPVDhRMFg0U0doLWc1QVExV1psZFUtNkFjLUtBVVhFLUU3OXB0QXV2Zl9xMlhUMHVFMzN1SFQ5Mk80cTdiQUcxOW9fS2EzNHYzd0twSW10bURIWTlscWlVV2dUY9IB0AFBVV95cUxPeUk1Q0dfa1gwa2Fkbkh0UGl1YW0yQzhMbk9abDRwTmFWdndKdE1qNm9OVFc5a0x5ZmxNY2hQcUVfWTVFMVFQZzFCS3RKNm9mOUF4bk9MMHZ5Wl9ieXVKaks5Y2dCN2VVLTBpN0hVbDJqcUgxUmh5eTlIMHFOUnBsbG4yZmJReV9leWNlRTNWN0E4ZHI4OVotZF80bGNCY0JpckJZTkRqcU1wbllVdm91Q1NPSHpia1o4ZTRCWTliNGVHWE9DVnA0ckVFWEhBUjZS?oc=5",
+    "pubDate": "2026-12-28T02:49:08+00:00",
+    "displayDate": "2026-12-28",
+    "source": "The Korea Times",
+    "lang": "en"
+  },
+  {
+    "title": "South Korea’s PIPC Issues Privacy Guidance for Agentic AI",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV3d3SDR5ZDRiVlB2NjY0U3NZUGNrVFQyanF3YXBjdEF2VzdyWTVldzNHR3dKVEluWEYxdGEzby1FUmc5bU1FQjNUMTkwYlM5TzkwYndvaFU3NzZkVXhQX20xdG5YeU43aGdJNnk1WGpqS3Ridng4d2tQbWs3Q1djYWVLM2o?oc=5",
+    "pubDate": "2026-12-28T02:43:03+00:00",
+    "displayDate": "2026-12-28",
+    "source": "Unite.AI",
+    "lang": "en"
+  },
+  {
+    "title": "How CrowdStrike-Zscaler Deal Could Bolster AI Agent Defense",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUU9fVWRiMDllWGpyVVc3WE93XzExS0l2c3ctRm9JekpKYnpScnpid1puWm5YTFBiZDA5ekF1a0hmWUhZZkl5dG1LZFQ4b3pfM2ZKZmtJX2I0ZHMyWG5MZDJsbE9XN1FuWmVOQ2d4Sm9lN2ZlMno5Ukw3RzZDVzZlYVpMcUJtMnVMd09RVUgyd0RPa1FBc28tcGtSRC1DaW9GT0E?oc=5",
+    "pubDate": "2026-12-28T02:33:26+00:00",
+    "displayDate": "2026-12-28",
+    "source": "BankInfoSecurity",
+    "lang": "en"
+  },
+  {
+    "title": "메멘토AI, '클릭AI'로 사명 변경 ··· AI 에이전트 중심 브랜드 정체성 강화",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12T0YwUnBqRDl6OEdoekV5SkNVbF82RFk2bE1EbVdYUThlRmFkaldGSHd2QWxCNkd3aWllVlR5UzNoNlB2SG4yTW5FX1owR2VhWWFMVHlxc1BMY2U0a2dsYTVUSjFfYXAtd2NhdQ?oc=5",
+    "pubDate": "2026-12-28T02:31:59+00:00",
+    "displayDate": "2026-12-28",
+    "source": "데이터넷",
+    "lang": "ko"
+  },
+  {
+    "title": "AI 에이전트가 낸 사고 기업 책임…반복적인 정보제공 동의 생략",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DaHl2eVZrN3pxMUFVdmdONmJ0WXNzYjAyaVpSYURFRWJQVVFTSzNNVDhxeTFQOWZyMzFUTlR2dW1EUlgweXJUWDYtNWU0blpHc0hGS21oUWdKNm1td012bQ?oc=5",
+    "pubDate": "2026-12-28T02:29:13+00:00",
+    "displayDate": "2026-12-28",
+    "source": "아시아경제",
+    "lang": "ko"
+  },
+  {
+    "title": "금융보안원 사이버본부 개편, AI 에이전트 관제 구축",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5Vk51UVJxRG5Dc3k3WmRKeW80MGNmV3lzOXMxcHFQSU1pQ0JPV21QejN3QW12b2RlMXlYNWtwVl9uNFNOa1BDM1F1T3RPVTBOSzE3MHVfZWxFaDlUSjIyR2s5TnBKbVV4RzdXcDlqOA?oc=5",
+    "pubDate": "2026-12-28T02:27:51+00:00",
+    "displayDate": "2026-12-28",
+    "source": "전남일보|진일보",
+    "lang": "ko"
+  },
+  {
+    "title": "Korea Puts Liability for AI Agent Errors on Service Providers",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRnp5WTQ3bS1nUFE2Mzlvb090SE5YZkI0TzBhQ1ViUF9yT0pUSmp4RkdFMXlrYmJLaVJHUmhLb1lYcnpEeElHUEZzUTBCQi14VWYza2tzdWVucmtHUGVSdDdoUlE1RG5hM0dEVWtZRHlYX3ozNzEzOUhmVXUwLS15ZXIzR0o2ZW9vNHAxalIwRy1Od1EzRWNjQkx3?oc=5",
+    "pubDate": "2026-12-28T02:25:23+00:00",
+    "displayDate": "2026-12-28",
+    "source": "Seoul Economic Daily",
+    "lang": "en"
+  },
+  {
+    "title": "앤트로픽 AI 에이전트, 일부 시험서 부정행위 은폐 시도 40% 넘어",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BVVVsRmJ6a0Y3NmwtUGw4bmlmclQ4Nm9BeThaTjBoT19MQWl0em9SNlFHdGZvVEVnMllsTzZXUW9GTFg2WkdBU04zNA?oc=5",
+    "pubDate": "2026-12-28T02:24:55+00:00",
+    "displayDate": "2026-12-28",
+    "source": "앱스토리",
+    "lang": "ko"
+  },
+  {
+    "title": "Pickle remains S. Korea's most used AI agent app with over 3 mln users: data",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UTjcxNFdBN2lUcTZqSDFUanVWNktfOEszRVA2MkFRQjZVVmh1ZWFub1h1cXdlcWFadVB2U2lTck4xVHZidzZSdGxEVmtPdjlaLVh2THluRWdLdw?oc=5",
+    "pubDate": "2026-12-28T02:16:32+00:00",
+    "displayDate": "2026-12-28",
+    "source": "Yonhap News Agency",
+    "lang": "en"
+  },
+  {
+    "title": "\"기업 책임·이용자 통제 강화\"…개인정보위, '에이전틱 AI' 개인정보 처리기준 마련",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05djA5ZmZNeFFqY3g5SlNTR2h5VlNVVGdYeGdVcS05bTN2Q21wcHJIRTlHN1BqSi1xQnFwUDJtUWVXbm9oQXJ4cjVkXzU4TmotLXNycGFoUmZDanRBR2R4ZzlicUd2ZjQ?oc=5",
+    "pubDate": "2026-12-28T02:14:31+00:00",
+    "displayDate": "2026-12-28",
+    "source": "청년일보",
+    "lang": "ko"
+  },
+  {
+    "title": "조달청, AI 에이전트 개발·제도 혁신 직원 10명에 포상",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSkpZUEZuUnNhOVpFNUNUaUVubUxrMl9IV1Y0aWNZdjlDb0NLbWV3TXowR2R5eXhyb0tTNHpzcVhScWlaYXpLY1NPOGtCSFhUVlM4amJ2OHRjaV9RbmZxTWh2aGdBSlE2b2Jvei1MN0Rkc0tmQ3JxektBS1FsWjRSNnh2eVJXU3pkNzdzRU9WZThDOVdEZElVc1o3Mk1jaFhXVUlRbHprcDAtY19tbmVUejN0Ul9jM2JROHlubkJqcXEyUVZrM0N4U2ZFRU5pZFJVcG9TT2Z2WHJrLTdFa2RKNW1QSVR6MW1lWGszR1czMmFzb0RlbktJMUlwR2tPTndxblE?oc=5",
+    "pubDate": "2026-12-28T02:13:00+00:00",
+    "displayDate": "2026-12-28",
+    "source": "데일리안",
+    "lang": "ko"
+  },
+  {
+    "title": "AI 에이전트 리모컨으로 변신한 래빗 R1…최대 20대 기기 연결 지원",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YRW11Y2hkLTlrOGNXb2FaaVU1ZU1ETUFabkRRUldSY2FQNURYNUEtSWVqMVg0bW9ScFRCWGZsSy1wT28tWk9FZVBpazE5OHdybmlBeWVuUGNlblBXemNHZnBvdjZraEJ2d3VIVEtkeXhPZFU?oc=5",
+    "pubDate": "2026-12-28T02:12:15+00:00",
+    "displayDate": "2026-12-28",
+    "source": "디지털투데이",
+    "lang": "ko"
+  },
+  {
+    "title": "\"에이전틱 AI 사고시 책임은 사업자가\"...개보위, 안내서 발간",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pbGpkcjl0TXAxUXVDbHF4NkQ2MXdYVTdfVkdoclhfRUVPNzBIUnpDNm5fX0EzOXMxS0UwRkRzNXFjeU9EYm1KSF9ZM1ZWYjgzaGNFSC1R?oc=5",
+    "pubDate": "2026-12-28T02:00:03+00:00",
+    "displayDate": "2026-12-28",
+    "source": "지디넷코리아",
+    "lang": "ko"
+  },
+  {
+    "title": "개보위 \"AI에 예약·쇼핑 맡겨도 개인정보보호는 사업자 책임\"",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oR3RBSmE1YngzUHlMV1RULUZKSkNvcE5yN2lBQmxFeEE4ZEJ4cHNqT1NuY1FuUm1rTHl5WGNEOWdnem1PaWtLdmZRb3VTQTJRay1GRE5uZ2xUcEXSAWBBVV95cUxPRjd4TEFJX185SElwSlo5U1dDLXJnSm9DTVgxdGZHNzcwRlZwNFd4Z0ZVbU5hb2JTX2N4UEhENDJaM2hIQzJUUm9CemZXUU9IcDVKRDJZZnVpSzUyc2MzWGw?oc=5",
+    "pubDate": "2026-12-28T02:00:01+00:00",
+    "displayDate": "2026-12-28",
+    "source": "연합뉴스",
+    "lang": "ko"
+  },
+  {
+    "title": "AI 에이전트가 개인정보 처리해도 책임은 사업자가…정부 기준 제시",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FaURCLXByb2JDTnVrRlVKWmo1NHpEeS1sQXp5OC1vSFlMcE5NTl9xQnpyeTRXc09CZkMxMUYxWnVua2ltOTBxVTFKeGJ6YWswNlRkLVZZVXI0THc5LTUzeDRsemNJQnM?oc=5",
+    "pubDate": "2026-12-28T02:00:00+00:00",
+    "displayDate": "2026-12-28",
+    "source": "뉴스1",
+    "lang": "ko"
+  },
+  {
+    "title": "\"시킨 일은 별도 동의 없이도 가능\"…개인정보위, AI 에이전트 안내서 발간",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lOVhvUkJyd2tJcnIzREtDV1EyTGctV01iby1OUTNsQVRSWGd4WjZNYWUtdldLOE80M2lqRDdxSTVteUFwVGYzOWY3RWp1azF5UEhIeFl0VkxOSm5BZS03dlExVU80d0XSAWxBVV95cUxOT3hzRVVKUS1MenFSU1FGNzdmV2tON0c1U3VMc0hoZy1PVUIzdmxJQlZTbl92VXNHQ2FHVkFxaTBLSDFtOHlYY3dOZkFUanhpdzQ5WThIQ09JMmZTSnN4RkVJdUtvZWUyZ040bk4?oc=5",
+    "pubDate": "2026-12-28T02:00:00+00:00",
+    "displayDate": "2026-12-28",
+    "source": "머니투데이",
+    "lang": "ko"
+  },
+  {
+    "title": "개인정보위, AI 에이전트 처리 기준 마련…사업자 책임·이용자 통제 명확히 한다",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYTUzMUplMnVKVUl1dFJXcmh2MTIySnJzQjJIWDFOLUg5elctX0FhVFd6ajNZSUhHVEZxWFp3cUFMUUZnRUJBRUN6M3FyMVFIeUZ1STZQMk9keTd3M2p3ZGZJNjhIRDdCVEdXbGx5bVkxVzJuaTB4YjBETEZBTXoyalZwWEQtUXR5dnhSeWQzRTZDWUQzLUtLVkp0eG9JVDBZdUJZNWFwUENPMG1qQ1QyaElIdm1BMzV1NzctQnk1dmJ0ZUo1ME0wY1FhVm9CdHp0ZjhWWXg4STl0VVg5V3FDd0VMQzRXMC1yNjdDOG9wOXFvei04c21kTTlhT0VmR3ZPQ1E?oc=5",
+    "pubDate": "2026-12-28T02:00:00+00:00",
+    "displayDate": "2026-12-28",
+    "source": "데일리안",
+    "lang": "ko"
+  },
+  {
+    "title": "\"AI 에이전트 개인정보보호, 사업자 책임\"...정부 가이드 발간",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vZmFCYTFnSWUzU3dtc1JNMU9EU05UR3ozX2dNX3ZMMHdpNE1YZVBxYkFoWVYtYUJOOXRDbTFuNUJ2N0hYUXd1ZktqQzN3b0RjaUpWMk5RRkRQU0VXcTNOZy1KQUZjMkUweWZ0dEZ0MDdTUTQ?oc=5",
+    "pubDate": "2026-12-28T02:00:00+00:00",
+    "displayDate": "2026-12-28",
+    "source": "디지털투데이",
+    "lang": "ko"
+  },
+  {
+    "title": "와이즈넛, K-뷰티 매장에서 AI 에이전트 실증",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xMWllM3NaRWpWenZnempkdGx6QVVkdG1WOEVtS0lZN3pzR2ZCX0tObjBFVWJmLTZmLW9lVkpudHdVTkdRbldlbTl0Q1M2NVE?oc=5",
+    "pubDate": "2026-12-28T01:56:33+00:00",
+    "displayDate": "2026-12-28",
+    "source": "바이라인네트워크",
+    "lang": "ko"
+  },
+  {
+    "title": "두산로보틱스, 엔비디아 피지컬 AI 접목 에이전트 샌딩 공개",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wQVZyQTFobzBlZGtHRk1lc2xhdzU1bEFaMk9rUDAyZnVVLU13X1Vra1Q3WnRGel83X3hkbmRoaFFlSFAtSWk4TkNESmFNWVg0TkRra3gwbF8zMzJpUk9QTXdKTk9YclJpU2FMcQ?oc=5",
+    "pubDate": "2026-12-28T01:52:59+00:00",
+    "displayDate": "2026-12-28",
+    "source": "투데이에너지",
+    "lang": "ko"
+  },
+  {
+    "title": "메멘토AI, AI 비서 '클릭' 재개 앞두고 '클릭AI'로 사명 변경",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jaVNyZko5SXV6RUNqNWlfa1d2UGlCUDloaDY4M21sdmc2MHMxNEl1dzdOXzR0RUJKN1BzaklXczFnZTRBbTNWZkg3Y3NkNnpyZmpad1ZnOVFrYjTSAWBBVV95cUxPVHc1UWVHVU8wM0lRTXM1RWJtOTNIOEVNX2dsVkZkNG5ycGhfcURJMXR4S0FFNDZEMHBManhhQ3lLVGttd1FCSWQ0MVZlQWNkRi1pQ0tWVU5ZZ0pBMk1admU?oc=5",
+    "pubDate": "2026-12-28T01:51:02+00:00",
+    "displayDate": "2026-12-28",
+    "source": "연합뉴스",
+    "lang": "ko"
+  },
+  {
+    "title": "송년·신년 특별기획 ④ ❙ 2026, 기독교의 전환점: AI 에이전트 시대와 미래 목회",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SZFJ0N3otSFQ4UGdXUjdXbG9iRW9GTy1iRXJqdGJjS3pTUmtxa2lmNTVOTWREbTQ0VC1wQ2ZTaFRPR0lady1na1Z0UjZPbE8yMVdEdjNoSk41QWR1dzNwRGZqcnZLcjZrZmc?oc=5",
+    "pubDate": "2026-12-28T01:44:42+00:00",
+    "displayDate": "2026-12-28",
+    "source": "뉴스앤넷",
+    "lang": "ko"
+  },
+  {
+    "title": "메멘토AI, ‘클릭AI’로 사명 변경…다음달 4일 AI 에이전트 서비스 재개",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lSm53S3VnVFY0T0ZGN3Y3UzEzNEcwakR1OUJRcHBKdEhfNWNZMHVOZzlyakpSVnpzN2hkMG1OdjVrTWp4cXVpYldneFBwTjVieU1sVkU4Skx4RHhibnNhLVB0MTY?oc=5",
+    "pubDate": "2026-12-28T01:44:24+00:00",
+    "displayDate": "2026-12-28",
+    "source": "디지털데일리",
+    "lang": "ko"
+  },
+  {
+    "title": "[AI픽] AI 에이전트가 게임 대신 해준다…넥슨, 'AI 커넥터' 공개",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RLVFDOVpBNnNFUGI4ZUNEUTJRNFpXUnRWSHBITmhtUVozNThreU9CTFRuS21KVEtjM1ZZRUFra2I3WEpDeTBDS01HTU5WTjRFMHc?oc=5",
+    "pubDate": "2026-12-28T01:39:04+00:00",
+    "displayDate": "2026-12-28",
+    "source": "매일경제 마켓",
+    "lang": "ko"
+  },
+  {
+    "title": "스마트폰 조작하는 AI 에이전트 ‘클릭’, 메멘토AI 사명도 클릭AI로 변경",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KcVVFWUdiaXJvSkdwNFFsLXBjNTNISmFCMzJWNmVCek1LSVdjUWlvRTlwbUlIRGhDaTBWZlBmZkNYWk9CcHRqaFZvdktwajU5TUlLWlJSVFNlZTZ2MmNycU1OQVVKOHN0RkkzWQ?oc=5",
+    "pubDate": "2026-12-28T01:25:18+00:00",
+    "displayDate": "2026-12-28",
+    "source": "뉴스탭",
+    "lang": "ko"
+  },
+  {
+    "title": "한진, AI 에이전트부터 글로벌 물류까지…수출 지원 경쟁력 강화",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rTHJ2eVlrSXBLN29vRm14NjQ0LXB1V2txZ2tXTkxjaV9HbVFsTnJMUzRXbUpLLVZKbmhFaW9ubWhlOTNGWmR6XzlVVXBtaWlzRjRYbnRQSUtKcWJNc01WMktwV2tVNGxaaXFz?oc=5",
+    "pubDate": "2026-12-28T01:24:14+00:00",
+    "displayDate": "2026-12-28",
+    "source": "물류신문",
+    "lang": "ko"
+  },
+  {
+    "title": "포티넷, AI 에이전트 ‘포티에이전트’ 출시…“네트워크·보안 운영 지원\"",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEp0cEE5T3pTX3U5MG9DU2dVVmlnTUYyVVc1eEdURFJmZmJENXFxemhld01WWmJNdlJYRmRRaG52ejlSSXdIcjNzdnJYQ1Y3aHBpOVRidGd3WWtwQzFTcFFCaUNpeXVOaFIzOGZlMFdzcGlCS1hJOEpXdHJZRnVFcUtn0gGWAUFVX3lxTE96LUNDREVpZVRJN01wbFp4RTFSRzJHMHBqdHlWcDFDUVQwbGVnMkgxTmtfdDNpTUs4R0pIcFVoTTlPNGluOVdXd0RUOFF2UFkyejhDOGhjeW81ODZWUUlRWHpra1FTOUs2MmZNdlpsSzhpaWkwbnA0T2N4UWVHei1FM1dGbHM1amRKc09BcEdyTGo2REQ1UQ?oc=5",
+    "pubDate": "2026-12-28T01:21:00+00:00",
+    "displayDate": "2026-12-28",
+    "source": "Chosunbiz",
+    "lang": "ko"
+  },
+  {
+    "title": "Fortinet launches AI agent for network and security operations",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUY1ROVVI1ZFk3RU1fUUpkeXF6QVMxVnBnTUMxY1UyMGdudUpoalk3Qy1aVVgzRzhGQkotZlNhaGFCazBQcVBfaGJKMGJRT1Via1lETTFPdHQ3TzFIMExEX2poRlpLOFEwY1ZtS2ZEM1lQUjBFbHo4Vmpn0gGOAUFVX3lxTFA3UmJEVUVtU05yZWpMUWdQai1FZ0V4WTgtN1RrZURrZWdXc2Qza2VSVFpKMDRXU1I3Z2RJRXY5cDQ1TlF4QmFwRWRoamVLeW9ZR3loQ3FBcUhzZDRqZkhzRFpHajZFVl9uN3NaNWFlLVYwT2JkSjNrVXdpcERlWnVsR1VCMklNM19MNGtZb3c?oc=5",
+    "pubDate": "2026-12-28T01:21:00+00:00",
+    "displayDate": "2026-12-28",
+    "source": "Chosunbiz",
+    "lang": "en"
+  },
+  {
+    "title": "경찰청, ‘수사지원AI 2.0’ 정식 운영…수사 서류 작성부터 조서 질문 추천까지",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95UzlBcDNTb3ZDTkVQcHl5UjljSDZlVTZXeTd6RjZNbVN1X2xzYkliajl6VzBhZU9zcm9IamxaV0RQd1FOTHd2eDQzWTJ0Qm51VWdzZG4xLXRpNjJnaGJ4eUN2QnVpNzQ?oc=5",
+    "pubDate": "2026-12-28T01:10:59+00:00",
+    "displayDate": "2026-12-28",
+    "source": "인공지능신문",
+    "lang": "ko"
+  },
+  {
+    "title": "포티넷, 네트워크·보안 운영 통합 AI 에이전트 출시",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pMnBBaEF1U2tzX3BkWkFjWG9SWFh2NWY0VXpoN1piYUNQSFVpRDJwdGV6empkRXNhTUZCZEdvM2JBYWlhdGNfRllpdXc0Ui12SFBCMHk0V2o3OEdVVHVvYXAxM25pR0pFdjlnTQ?oc=5",
+    "pubDate": "2026-12-28T01:09:38+00:00",
+    "displayDate": "2026-12-28",
+    "source": "데이터넷",
+    "lang": "ko"
+  },
+  {
+    "title": "\"30달러면 금융기관 25곳 표적\"…AI 에이전트 악용한 사이버 공격 확산",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nU1R6dFRLVm9JZi1WUHlSNFB6SUpyaVM3TW4xNklLMmFrbERpdzFlMmpybU1reV9jeGdPcGJMM1VrQ2lINmxTNXJPZ3F4R2ZFaHNZYi13?oc=5",
+    "pubDate": "2026-12-28T01:08:30+00:00",
+    "displayDate": "2026-12-28",
+    "source": "지디넷코리아",
+    "lang": "ko"
+  },
+  {
+    "title": "마이크로소프트 “AI로 공격 비용 급락” 금융 호스트 25곳 표적 확인",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10Q2FjaGJkRGpra2FuT183MUpFajlodk01WGxQbUxUVnJRb3lPVlRxZFl4c2p3eWRCQlRsV2xNU2VLYmZEUkRhZzRLN19fMHEyNEVOTkwzR3VLUDJJTkNF?oc=5",
+    "pubDate": "2026-12-28T01:06:49+00:00",
+    "displayDate": "2026-12-28",
+    "source": "헬로티",
+    "lang": "ko"
+  },
+  {
+    "title": "포티넷, 네트워크·보안 통합 분석하는 AI 에이전트 '포티에이전트' 출시",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YV2ZNaVBjTkJoTlhDTzBpQXM0TVg0dDYzbktZM1VSYWsxLVZjdTNNajUwdmRNVmk2UjNaSUVBeG1XQ3VhVTVJUkJhbW5HUmNKR2lORVFHSGFrZTFUamxn?oc=5",
+    "pubDate": "2026-12-28T01:02:17+00:00",
+    "displayDate": "2026-12-28",
+    "source": "헬로티",
+    "lang": "ko"
+  },
+  {
+    "title": "MS, 해커와 AI 에이전트 대화 들여다보니…금융기관 25곳 공격에 단돈 30달러",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RX1NDOHgwOUt0U1B2cHZrMWVhM0Y5enFtRG1CNUhfVkFscWFwM3JJTTJLbmV1RHQtZHZ3WnVkMjZLeDV0eVJRSTdxbTRQbjM2b2RwVUprd2RsZkdKRGdLbG9CaGE?oc=5",
+    "pubDate": "2026-12-28T00:59:26+00:00",
+    "displayDate": "2026-12-28",
+    "source": "디지털데일리",
+    "lang": "ko"
+  },
+  {
+    "title": "페르소나AI, 기술성평가 'A·A' 획득···2027년 코스닥 상장 추진",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5eXM2bk14NW9OZzZobDMxakJWWmJpekVzdkRjMjdWaDlGU2RvZXhOdG1iRTR4VzdoaFJYVnM5OGN5ZEt6UmVJM1NqdjF4Zw?oc=5",
+    "pubDate": "2026-12-28T00:58:11+00:00",
+    "displayDate": "2026-12-28",
+    "source": "전자신문",
+    "lang": "ko"
+  },
+  {
+    "title": "AI 에이전트 정산·송금 앱 헤일로, ChatGPT 플러그인 공개…사전 신청",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81TUctb3ZiOE83SmNWSUd4dHBpTzYtWmpjT0tMVDJWOVhHSDBkSktxNExUY1JxREFFaTFzanRkcVNpQ1pjMUNtYlFIUDJWaEE?oc=5",
+    "pubDate": "2026-12-28T00:56:08+00:00",
+    "displayDate": "2026-12-28",
+    "source": "와우테일",
+    "lang": "ko"
+  },
+  {
+    "title": "인티큐브, 신한카드·투자증권 통신인프라 사업 수주…AI 에이전트 `확대`도",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94eVdGZlNWQzF5SlRfR2lCTVJXbWI5Qm90ZEVJZHRpNjB2aExMY1dJVzJ5dEhmY2k0S2Z0YzNUaktOa0x0WnJxbFNtWDVmZ18wRmtpeVlya3pFem52ZHhvdDRhOVU?oc=5",
+    "pubDate": "2026-12-28T00:47:01+00:00",
+    "displayDate": "2026-12-28",
+    "source": "디지털데일리",
+    "lang": "ko"
+  },
+  {
+    "title": "두산로보틱스, CES서 엔비디아 손잡고 AI 연마 로봇 첫 공개",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ydzAzZW91em5RWE1qQ0dWYmlMbUFoSVVmLXhwdzFrTWlvUWNMM3o1aDNlaWpNaXZzNXJRVU1CWnZTa3AyUmszR1FQeEVDeGt2YXFjWkJFWm82VzTSAWBBVV95cUxQaEtMTExLMFptVDlVTjNyUEtnYlpJRUNYaUZaeXJEcFBZZGwtN3h1Z3JKd3NJczB2cWxEdzZuWGlGai02ZV9NYk9fMzA3dExRODRuVjctMDFBeDJYZUViM1g?oc=5",
+    "pubDate": "2026-12-28T00:41:55+00:00",
+    "displayDate": "2026-12-28",
+    "source": "연합뉴스",
+    "lang": "ko"
+  },
+  {
+    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQNFJUaWxYQmNvV3dXWUFJTE81Ym9rLTluak4wRFNRU2lSY01oNnhRY2tnLW1SX3AzQ0ljWDRoMmlKR19VWXpPRnQwWQ?oc=5",
+    "pubDate": "2026-12-28T00:40:03+00:00",
+    "displayDate": "2026-12-28",
+    "source": "GeekNews",
+    "lang": "ko"
+  },
+  {
+    "title": "핑거, 엑셀·ERP 경계 허문다…AI 에이전트 연계도 추진",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aUW1FUHEyWGk1a3RTVVRsdW1nVFJqM0RrSGhWWW9mRzJmWTZxRjctSW9ZSWYwbTFYSy10MnVHZFdQSDgybGRXYVlMQmVGWjVHUUNjUUZEb1hadw?oc=5",
+    "pubDate": "2026-12-28T00:37:42+00:00",
+    "displayDate": "2026-12-28",
+    "source": "파이낸셜뉴스",
+    "lang": "ko"
+  },
+  {
+    "title": "마이크로소프트, “AI 에이전트에 사이버 공격 위임 추세… 30달러로 금융기관 25곳 표적”",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXFydHh3eGFLX0RMOF81SnJtUG1GbTZLUXVKSDZKQUU4ZDBwVUxYOUpETG1kUmsxRnNiSk1jeW5UdHRFWGFKYVpaamd6QVVtS1pIdng3RERJRkxIRUt4OWhzRVJ2bUZjblNrMGpidFBoSnJZNXROVzhBWW42SlAzXzdzbktwUlV2aEpRUG5B?oc=5",
+    "pubDate": "2026-12-28T00:35:06+00:00",
+    "displayDate": "2026-12-28",
+    "source": "캐드앤그래픽스",
+    "lang": "ko"
+  },
+  {
+    "title": "두산로보틱스, CES 2027서 AI 에이전트 기반 '에이전틱 샌딩' 공개···로봇이 연마 작업 스스로 판단",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51Qzl2OUhGbDE1cW5Sd0tkRERCRzQwOUY5ZllpT2UyTnpJN1laa0VlV2dhaWpFWDNfdXdFS0MyQ2ZramMxVjFqdU8wSWRER0xhaktKN0NjVkxGbGYzY0dEQzdLVGV3N0pub3BGYQ?oc=5",
+    "pubDate": "2026-12-28T00:34:45+00:00",
+    "displayDate": "2026-12-28",
+    "source": "스마트비즈",
+    "lang": "ko"
+  },
+  {
+    "title": "HRD 담당자부터 AI 에이전트 직접 활용…에이블런, 조직문화 실무자 교육 후원",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTNUNVQ1BiVVlycF9IN0kzUUZ6Qlc2c21reV9JUThmUlRyeTV0SkJUQURkWVk1SzZHd2l4MmY5bVZSb1V0YlJRS013d2dFVHhNdVVYUGZGWC03Yk1ZbDExNkZWWkF4cHhaLWhBUg?oc=5",
+    "pubDate": "2026-12-28T00:34:38+00:00",
+    "displayDate": "2026-12-28",
+    "source": "뉴스탭",
+    "lang": "ko"
+  },
+  {
+    "title": "해커도 'AI 비서' 쓴다…30달러 비용으로 금융기관 25곳 표적",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qVDJZcUE1aHVOU3J0MDlUZEZ5UXZlVWVxOFRYazRrdmdobFF1YURJMHlBWGdqM3ZSQ0RxNWxFLUl2X052cVRfRlJOczV0R09YS1F0d0lnMlFfZDTSAWBBVV95cUxQTEZBdEhqa2pObXVWZkdmOWxRX081SDdvWnJ6Vk11RHNKVE9IVFc5NXJmMk1hcENtdFM3NEJQNjBGVmt2LW5hYURGVmM2bFdFTk5HUzdPZXR5TURxR1N2aV8?oc=5",
+    "pubDate": "2026-12-28T00:30:53+00:00",
+    "displayDate": "2026-12-28",
+    "source": "연합뉴스",
+    "lang": "ko"
+  },
+  {
+    "title": "메멘토AI, 클릭AI로 재탄생...모바일 유즈 기반 AI 에이전트 고도화",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01aWluWFUxVFpOellRTEcydk1VY0FLdFRtUFhfbEFrVTd2SkRDOXJBUV9vZXMzVFUxRVJkZXBtSFlRSmFfSzgyR25GcWh4NWUzZWh0aWcyNC0ydm9qMWxLQkVBOWoyLU52UC1jVUdjUEROeTA?oc=5",
+    "pubDate": "2026-12-28T00:22:30+00:00",
+    "displayDate": "2026-12-28",
+    "source": "디지털투데이",
+    "lang": "ko"
+  },
+  {
+    "title": "와이즈넛, K-뷰티 매장서 AI 에이전트 실증…피부 진단부터 제품 추천까지",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RNFY3WG0tLVFCVGRSRm93MHpZRXVIYUdvY0ZvV3I2MkNsOEt5dy1fcjFIS1BwbHg2TGwtWkowNVc2TVd1cGUzVGxrS09oYVJFT3VDOGhWWjI3QQ?oc=5",
+    "pubDate": "2026-12-28T00:16:34+00:00",
+    "displayDate": "2026-12-28",
+    "source": "아주경제",
+    "lang": "ko"
+  },
+  {
+    "title": "AI 에이전트의 통신도 양자보안으로…제논·키페어, 차세대 AI 플랫폼 공동 개발",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kcHVGb1JleUJtVGZocVdNcW9zRjdKZEJ1RFhOdDVlX2dfOFc0MXVsVnhTTkJvcUFYWmVMRVVrT1hQYXBaSWFHNHJSeE9YWjdlWU5yejhDUjBPQXVjbjBob3ZGaEhDcU11TkM1bQ?oc=5",
+    "pubDate": "2026-12-28T00:15:55+00:00",
+    "displayDate": "2026-12-28",
+    "source": "뉴스탭",
+    "lang": "ko"
+  },
+  {
+    "title": "AI 에이전트에 공격과 의사결정까지 위임...추론 비용 30달러로 금융기관 호스트 25곳 표적",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGc0NrdmZHNkNMM00tdk5VNF9neExUck9ucjNGTk5idG9rSkEtb2dJTnhmVFJITFN6Z3BCbjc3QUsyY2dnc0Vkc3lJbkxhaFFjMVdyYmRTLVVFXzhiQ0doU1pHYTFiOW45NFE?oc=5",
+    "pubDate": "2026-12-28T00:15:50+00:00",
+    "displayDate": "2026-12-28",
+    "source": "지티티코리아",
+    "lang": "ko"
+  },
+  {
+    "title": "지키려는 플랫폼과 파고드는 AI 에이전트",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVVDZHV20yMW4xQXdmSDJZckxEaWNodF9jWTJGV1h0SlJYbno4eVZrV1lCOFNqZWN0ZnhLTWVmdFQtZE5EaHpRcWNIX3dxVzJBczZLU2pqOFI?oc=5",
+    "pubDate": "2026-12-28T00:14:56+00:00",
+    "displayDate": "2026-12-28",
+    "source": "네이버페이 머니스토리",
+    "lang": "ko"
+  },
+  {
+    "title": "제논, AI 에이전트·피지컬 AI에 PQC 입힌다…'美 NIST 양자표준' 키페어와 플랫폼 개발 '맞손'",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSWjhmMVpBVE5LOU9qeVo5ekpKUjQ5eVFxUU9Jb3JUOWxKSjdvZEVQa0QtTThtb0RUdTNWQ2VtODhmTUhmbXlmbTJFQWJVSmNsdmp5cmIzUFNWeGtjMnR1ckZZZXJqMXlOMWVyUg?oc=5",
+    "pubDate": "2026-12-28T00:09:16+00:00",
+    "displayDate": "2026-12-28",
+    "source": "프라임경제",
+    "lang": "ko"
+  },
+  {
+    "title": "한국AI에이전트교육협회 창립…초대 회장에 최재용",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02bm11Zmk2bV9FNTRNUHdvWlFlaExVNGtOWk15cVcxelNYVmE3UXpycGFlMV9fdWF6bzV6QlpNY0NlN3NsaEx5UEVORF9QWGpFUGpyb1lPQzJiczJ0RVJ2VDQ3cEpDa3ZzYWhVaQ?oc=5",
+    "pubDate": "2026-12-28T00:08:57+00:00",
+    "displayDate": "2026-12-28",
+    "source": "파이낸스투데이",
+    "lang": "ko"
+  },
+  {
+    "title": "에이블런, HRD 담당 대상 AI 에이전트 실습 교육",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PVEJtM0RsOWY5VmhJX3E4bzZvM1RXSlI3RnhFQk9VNTZsb3VpcDBEcEFLalUyRExQOEtieElGN1pIQk9IN0JhNGpSWl82bXZMenhaYmx3?oc=5",
+    "pubDate": "2026-12-28T00:02:13+00:00",
+    "displayDate": "2026-12-28",
+    "source": "지디넷코리아",
+    "lang": "ko"
+  },
+  {
+    "title": "펜타린크, 아티큘레이트 ‘비비아’ 앞세워 기업용 AI 에이전트 시장 공략",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IUVJtWFVLVS1CSkZ2VGFmcjdfS3Fkd0lmWTU0RXpTNmFuQkNQeC1ERnVWbG1EaTNLT3h6cmNfZzN6cW14SGQtRkFWR0d5dG15QUlCbjlwZHFwekw4RFlONExSSDNWLTVXeHNLLQ?oc=5",
+    "pubDate": "2026-12-27T23:52:32+00:00",
+    "displayDate": "2026-12-27",
+    "source": "데이터넷",
+    "lang": "ko"
+  },
+  {
+    "title": "펜타린크, 아티큘레이트 '비비아' 국내 공급…AI 에이전트 시장 공략",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90Y2pMOU1odnBqdGNnNUN2NmFTUEFVd0RGRlFCV1hKSTBQQjNxTWpSTG9JSm9rUnJMcEdiR19OYWFTeFd5RWd3TFBOZFBVbVhMX21NUmtHSk9ibWxSbmg3cFc3QVh6NkU?oc=5",
+    "pubDate": "2026-12-27T23:50:23+00:00",
+    "displayDate": "2026-12-27",
+    "source": "아이티비즈",
+    "lang": "ko"
+  },
+  {
+    "title": "와이즈넛, ‘뷰티 리테일 AI 에이전트’ 실증 ··· 리테일 AX 확대",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZcV9xMENNbXZOTU51X2dBUkxxcDdINDBuai1LcDY2UTROSkdPa2N6cHJvOTRtcS01ZDNzZzVhZVROYWdieXltT3M0bjNkMXRydjFhVXVXNUxXUlpSTlZXX2pMM0NRbHR0ME9vYQ?oc=5",
+    "pubDate": "2026-12-27T23:50:10+00:00",
+    "displayDate": "2026-12-27",
+    "source": "데이터넷",
+    "lang": "ko"
+  },
+  {
+    "title": "포티넷, AI 에이전트 '포티에이전트' 출시… 보안 문제 원인 찾고 조치 제안",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzWlY5aTUtemF1alRWUnVjQkZmVUQxd3k4dHRsZzZJd0xzN2c4YXpVQ2pmbHhfc0czSWtqSkRmcV9kcjliWVIwa3c0amd3SUdpWDdQWTBFMVJiUW1BVDlxTkFtdDN0eHZHWXpleDBTblItUEE?oc=5",
+    "pubDate": "2026-12-27T23:47:13+00:00",
+    "displayDate": "2026-12-27",
+    "source": "디지털투데이",
+    "lang": "ko"
+  },
+  {
+    "title": "포티넷, AI 에이전트 ‘포티에이전트’ 선봬…네트워크·보안 문제 원인 찾고 조치 제안",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tY2RJWHk4U1JNaF9sN21MMkNra1ZCamgwWXJBbi1sMUhfdk41Z21rREcxTDFmOUdRZnNCU0hCY3VyRHN5ZWw5dDJiV2VVMi03SGxsdldtMnAtT0N1SWVXY0EtdkZrWi1H?oc=5",
+    "pubDate": "2026-12-27T23:45:00+00:00",
+    "displayDate": "2026-12-27",
+    "source": "테크월드",
+    "lang": "ko"
+  },
+  {
+    "title": "에이블런, 기업 HRD 담당자 대상 AI 에이전트 실습 교육",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTENELTVWekRrbEpobUpPd0JFTWUyamo4a251eTIweXdRYkgzdVhuamJUVVVLbE1URXlIa2dSeEhRZGdKM21IVFRfY1Z5VExGQW1VWkRpRGRrdzJJUnMza0VuWWM?oc=5",
+    "pubDate": "2026-12-27T23:40:50+00:00",
+    "displayDate": "2026-12-27",
+    "source": "베타뉴스",
+    "lang": "ko"
+  },
+  {
+    "title": "[점선면] 💍AI의 웨딩마치?",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0SnBsWm05N04tVzRPRnJoc0VjNnNnYjlpaFJfQWNfaTlueUVpYVMtSFdkNjZ1am1wNmNRQnNabGVVX0RReDBSelNDUW5ISUkxUnRTYW1VVk9mQVJ3ZEJLX1FwV3p3TzBlUGp5UGk5VQ?oc=5",
+    "pubDate": "2026-12-27T23:31:36+00:00",
+    "displayDate": "2026-12-27",
+    "source": "경향신문",
+    "lang": "ko"
+  },
+  {
+    "title": "NH증권 \"CES 2027, AI상용화 성적표 확인…로봇·에이전트 주목\"",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45Q3JjcWFhUlJJQ0R0dXQ3SFlqS2hiQk5wX05teXB3RTJDVk80QjQ4X05hY1VxT1ZRNnd0R3g2YlVmVWRmSi1YYW1JMGhKandFWHc?oc=5",
+    "pubDate": "2026-12-27T23:23:36+00:00",
+    "displayDate": "2026-12-27",
+    "source": "매일경제 마켓",
+    "lang": "ko"
+  },
+  {
+    "title": "[IT·제조] “중국산은 이제 옛말”… AI 에이전트와 3D 프린터로 집에서 뚝딱 만드는 ‘바이브 프린팅’ 열풍. 장난감이나 소품, 각종 생활용품을 해외 공장에서 대량 생산해 온라인으로 주문하던 시대가 저물고",
+    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1GemJHTDlxX25nT3l6NTBTM3lfS2xpUjFqTzhfVkVxbjFUd0c3b01vaGFyamczSGJrTndDNVI1Q2U?oc=5",
+    "pubDate": "2026-12-27T23:17:00+00:00",
+    "displayDate": "2026-12-27",
+    "source": "AI넷",
+    "lang": "ko"
+  },
+  {
+    "title": "Federal Regulators Urged to Mandate AI Agent Accountability in Banking",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTDF1a2xheWc3U21NVktHTTBJUjNRSk1TMlJUT0dpTGNxRk5oZmlkcEhFanRyMUVKNmNYYkRaSzhXblZjbmptMC10anRDWnA3MldqRVlRbklFdzVDWmlHN21XUEZWeTdjYVB2bHBpUWo3SFdOeXI4TVkzdDFQY3hoUGdFNXE3ZFJnQ09sVWtOQmYzZE9rekVzWDdhdVM5SzYxSGdYSFRzMTNCSlpVaWJyZ1BPUXkwMWU0b0hSSzh5WlMxUQ?oc=5",
+    "pubDate": "2026-12-27T23:05:51+00:00",
+    "displayDate": "2026-12-27",
+    "source": "TradingView",
+    "lang": "en"
+  },
+  {
+    "title": "Two-Month AI Agent Field Test: Shopping Done in Under 2 Minutes, but the Heating Went Off All Night",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96Z254MENwOTk1RU50MGF6Q2VmU1AzYndFWEZRa1FTTmZOMmRhNkh6TkpTUC1JWWNhY3RBMXU0YUg4eUtybzBpaUZnY1pUd25qWDhoZWpyWHBMWktRQkJ1WHF5NDJ3a2VqZzhFbnRVVWtCZmxZSmc?oc=5",
+    "pubDate": "2026-12-27T23:05:00+00:00",
+    "displayDate": "2026-12-27",
+    "source": "BigGo Finance",
+    "lang": "en"
+  },
+  {
+    "title": "[Editorial] Reimagining Television in the Age of Agentic AI",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTRGay1kcVdQSEQ3WDQ4ZnBzOWUzSmlpQmJoNEhhcE81TndFcjJwRWRhN0V5N3puZklwWXFKeEdoMnlpT2E3U0JOYlZkZ2RKejhWVFN0cThUdndrbXp3S2pGR0RISG4zbkRHTWJwNWxuellIU0t6RmtERm5YRFVGMTNkUFgtQQ?oc=5",
+    "pubDate": "2026-12-27T23:00:00+00:00",
+    "displayDate": "2026-12-27",
+    "source": "samsung.com",
+    "lang": "en"
+  },
+  {
+    "title": "Samsung says its upcoming TVs will anticipate your needs with AI without sacrificing privacy",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT3lUU25MRkJHN1FqbXFpODVsa3lROXRpNG1OWVJybnlxa2hYWEtBdUR0YUhwbHJtX2NjN2hrNHRnNWVLeUxMY2ZfU2Zfd2t6bUFMekYtODg3MzM0aU5GR3Mydmd1TTRpNk4yUXdINWJsWlVjYWNEZHlfS05kWEU0VTQ0Umh2WWZ6NzI4bmhKSnpSQ0U?oc=5",
+    "pubDate": "2026-12-27T23:00:00+00:00",
+    "displayDate": "2026-12-27",
+    "source": "SamMobile",
+    "lang": "en"
+  },
+  {
+    "title": "ChainIT Asks Federal Regulators to Require Accountability for AI Agent Authority",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOFJzTGRyQmJ0ZHUxQ2ZtTkgxYkl5WGhGT19HLTZ3Mk56a2k4bm82M0E5WXRTVW9CZjRBeEhtQ19LQlJCeDZobk9YYUlzMFl3c01kMVRlM0hYX0RqQ2FWamVtdmtCXzE3NEpiQ3JXM0w2YUExS0VxMW80dUxWZUJYYjRZemJ0VG1iM0dVcUhLZUpHcFJpcHNfbEM2V2tIZzVBZ2xKcVB0eHdnZk9DRVdWSklJNTAwUng1TkhqeWlvU3NvMHFBQzRMblpaRGRkZ0k?oc=5",
+    "pubDate": "2026-12-27T22:59:41+00:00",
+    "displayDate": "2026-12-27",
+    "source": "TradingView",
+    "lang": "en"
+  },
+  {
+    "title": "[AI핫이슈] 높아진 프런티어 AI 모델 문턱...AI 에이전트 연동 대형 변수로",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EUF82WEFoeHM5WFJkeVFiRGJOMmtDbmZzemZucU5qQWViazRZZXA5X3ZvRzJKUXVBUlFzaHZaVGJRRS1DaDZBYnIyZmN3enI4aVdoeXh6YjNDbG5nUUIybW9KUWdCbU1aZWV1M1QyeUJ3Ylk?oc=5",
+    "pubDate": "2026-12-27T22:30:00+00:00",
+    "displayDate": "2026-12-27",
+    "source": "디지털투데이",
+    "lang": "ko"
+  },
+  {
+    "title": "Five ways AI agent security could change in 2027",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObGo4aHFLZ3hvSmZrbmM2OW4yeHJDcW5ERERqQnVGRDh1U0xRS09xcnpSd1RwaG1GRzRmWG1CWkpZc3dGS3NOdmZLTnFGSDVYemZrZEtXT1h6dnhxdldNcVdKWFdoRURLNGl4QWowNmRfcU05Nml6TEt1S2hJbUxhVnBDbzh1M2M1Uzh0bHJncnVmQQ?oc=5",
+    "pubDate": "2026-12-27T22:20:07+00:00",
+    "displayDate": "2026-12-27",
+    "source": "Digital Journal",
+    "lang": "en"
+  },
+  {
+    "title": "AI 생성 콘텐츠, 링크 하나로 웹 게시·이기종 AI 에이전트 협업",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OMmRkZFlCcDAwQ1ItSTZJMUhURFVYakQxbjRqUDQzT1pTejlpbGdOVktYRGNhUHNFUWdGNl9UaGxYdkt4WWtTX2VHeXZReXBaenI4VmxXVVZRRUhHZXc0bXl0SElJcGZpeUE?oc=5",
+    "pubDate": "2026-12-27T22:00:00+00:00",
+    "displayDate": "2026-12-27",
+    "source": "지티티코리아",
+    "lang": "ko"
+  },
+  {
+    "title": "[2026 키워드-AI 에이전트] ‘답변’서 ‘실행’으로, 플랫폼 경쟁 새판",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xc2pkQUp0UzY1cU9fN1ZRUGhuTWM5Y3BYSzFCSlhqZGJ3bTQtenpiSHdaX21tdnFzR0pOd2tPNnpBRXNHWUctZTVEUjFWODRQM19tTHV5bE5xRm1JT3NUUnN1YkdyeERh?oc=5",
+    "pubDate": "2026-12-27T22:00:00+00:00",
+    "displayDate": "2026-12-27",
+    "source": "FETV",
+    "lang": "ko"
+  },
+  {
+    "title": "[2027 AI 대전망 ①] AI 부리는 AI …에이전트 경제, 산업의 판 바꾼다",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwU2dkTDRjZkxpR2NNVy1KaFJfd0lrZjN4cXRNNnhzUlROT3R4NWJCdnFoSUdjTWlfcEZYWmdvajFjNkRjNlJIa05QSjlWQk9yZ0RCVTBPLTBWRXVPRFJFbnlsekJ4LTNfOVQzcg?oc=5",
+    "pubDate": "2026-12-27T21:53:04+00:00",
+    "displayDate": "2026-12-27",
+    "source": "뉴시안",
+    "lang": "ko"
+  },
+  {
+    "title": "내년 5대 사이버위협은…AI 자율해킹 확산하고 섀도AI 위험도",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tN2hqcTRMQ19XN0VMSjVaLXEtTG1ZNFhlYkdfc01rMWtOZE5wd0VOYTVEaVZJSG9neWZtNS1IRUxGcXJBWTZFdEl4S0VIOENrdHc?oc=5",
+    "pubDate": "2026-12-27T21:30:01+00:00",
+    "displayDate": "2026-12-27",
+    "source": "매일경제 마켓",
+    "lang": "ko"
+  },
+  {
+    "title": "He tried to limit Meta's AI agent. He says it read his Signal anyway",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObUUwNDc4MHZxVGpaZnlQaVBTLUlJSHJGLUxBM3NINGJLVHhmYlRxOXREOGR4ei1Eb0F3MW9EY0tyempjYml1UXgyV1dldnl6Sk1iU3Jvc1NkMVJCb09STG85OHpPaFB2NFM3bEpWZmRqMHlZZXplb1lNakE0RVZoeHBxOVJsRW5mOWJfZQ?oc=5",
+    "pubDate": "2026-12-27T21:11:51+00:00",
+    "displayDate": "2026-12-27",
+    "source": "PPC Land",
+    "lang": "en"
+  },
+  {
+    "title": "Bret Taylor on why the AI agent becomes every company's digital front door",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYzJxeTRDUHBualZKRDB0N2dZblh3WDRfZzNPN0RhWl9GYy1ia1dkLXdWaG9Sd1lYZWJlSDFSYWJmWjQ4RnBRNk9IM1pBTHRNU28yaVQtM1pXLVp0N3RMbmIxS0h3dklkYk9vT09adUdjU29EbEMtWmxhY0JQSVNjTHUtR3NjNTRxeEtqSjBQcFlIZWFMeFI0MDdtSzdlbWwzMzBYN0VqMmgza21V?oc=5",
+    "pubDate": "2026-12-27T20:20:20+00:00",
+    "displayDate": "2026-12-27",
+    "source": "Dealroom",
+    "lang": "en"
+  },
+  {
+    "title": "홀로월드에이아이(Holoworld AI·HOLO), AI 에이전트 플랫폼 기대와 락업 해제 물량이 변수",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwY1Fwc09nMkw2dUM5UndjUFRiZFRUdnBpNTlhSFR5OFdsUndnUUkzX0QzY2xkZklwQXBqZ1hPNTBHZnZ0SjRyZmltVUxSZFJ0UEsyMEhiSTAwRGJ2UThxUk12akJiQQ?oc=5",
+    "pubDate": "2026-12-27T19:44:35+00:00",
+    "displayDate": "2026-12-27",
+    "source": "제민일보",
+    "lang": "ko"
+  },
+  {
+    "title": "AI Agent Decision Making: Risks, Biases & Controls (2026) | AgentsPulse",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CSVNxc2l2eWlBNmNoMHprbHFKek5NbFZkbnlkSlMxNV9XRjg1aENWbnNKazFQQ1l2dFFVSDdkRW14X2pKZUV4djZVSmJXUEo5T1NxcUNBVlRfS1RPN0w0X3M1U1FodTFjVHFtQ0Z5bEpOTzg?oc=5",
+    "pubDate": "2026-12-27T16:00:00+00:00",
+    "displayDate": "2026-12-27",
+    "source": "GitHub",
+    "lang": "en"
+  },
+  {
     "title": "AMZN in Talks with Meta, OpenAI on AI Agent Shopping",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbXZ1OHhwWG1KMnMyZVdTMGlKSWJuTjZMaG5BaVkwQUFqX0V5eHBDRExJb0pmMHBRZU04aDdWbXpYckVPM1gtcHNpWG5qXzlCUzRwRWVJLTFMeTMzNnVKa2ZpaHBGc2pVMzJiNXNQVENLc0lGR0hqRDRCeHVsanpEa05iNUNMQkQxWldabUhVX3BiQnRi?oc=5",
     "pubDate": "2026-12-27T15:04:49+00:00",
@@ -96,11 +864,27 @@
     "lang": "en"
   },
   {
+    "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYb01aVzBaeWl0ZE5MNG91b192VUpPMFgtVjBsckJPU0N2SEZzY0VycDBwN1owUjM0QV9tSWhzc1FZTDk3QzBHN2loNF9hdm93ZWhfOTFKeEwtd2o3TjRtX0M0Wnp5bzUzUm9B?oc=5",
+    "pubDate": "2026-12-27T09:49:00+00:00",
+    "displayDate": "2026-12-27",
+    "source": "보안뉴스",
+    "lang": "ko"
+  },
+  {
     "title": "전남광주통합특별시, 공무원이 주도하는 ‘AI행정 대전환’ 본격화 ‘2030 AI행정혁신 로드맵’ 수립…전 부서로 AI 활용 확산",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hY2NOc0FHSUdBTGVwV1lfMEdsVm5tSDZ4TFpXcHd1aTlVTlFJZjFLQ1B1b282M1BFc1VFNlN4TTk0bWtEcmxxMmZlYw?oc=5",
     "pubDate": "2026-12-27T09:36:48+00:00",
     "displayDate": "2026-12-27",
     "source": "더코리아",
+    "lang": "ko"
+  },
+  {
+    "title": "AI 에이전트 확산에도… 국가 승인 통계 7종 중 활용·관리 실태 조사 '0' [AI 에이전트 시대, 기로에 선 플랫폼 (하)]",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92NWFxNnFsTkFnTGI1UWQxeGF2c3JzcHRDVVRqUmFjNjZDWE5VeHktc1VJd2YzUmgwVWJldnNtcGJxWEtDaHQ1VDZLVWJ5eHpqcWh4Z0hxd0xRUQ?oc=5",
+    "pubDate": "2026-12-27T09:18:04+00:00",
+    "displayDate": "2026-12-27",
+    "source": "파이낸셜뉴스",
     "lang": "ko"
   },
   {
@@ -134,6 +918,14 @@
     "displayDate": "2026-12-27",
     "source": "와우테일",
     "lang": "ko"
+  },
+  {
+    "title": "Phemex AI Agent, One Month In: Four Uses and Six Checks",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtRVdidGw4NTQ5V0s3TGpvVHd1YlJfdk1NQkROM1JLWnZlRmFtdThHUHNNcWNQVjhVU2l2UlgwX2dlRzNocFZETm5va0NSZnFMSm9jWmRzTlFBU1ZFdkl6THRn?oc=5",
+    "pubDate": "2026-12-27T07:30:10+00:00",
+    "displayDate": "2026-12-27",
+    "source": "Phemex",
+    "lang": "en"
   },
   {
     "title": "스태그웰, 사람뿐 아니라 AI 에이전트에도 광고한다",
@@ -182,6 +974,14 @@
     "displayDate": "2026-12-27",
     "source": "디지털투데이",
     "lang": "ko"
+  },
+  {
+    "title": "Dolphin Emulator Under Fire from Fans After New Update Features AI Agent Use",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeGZwdXdRVTNiZHVSTDZzNVphMGQwRFBzSmE0QXR0RDgwMmVmZE1KalpyNGMyR0RfbFdhYVZCc05Fd2NRTFBCUHV1eGhrbm5FWjA0YnZKUURtX3RFbXh3ZWkwYldtcXpCc3ZMSDJHVjJBdmowUjFMZWYzMXJfRXRYQnVydU8tNlBCTTM5dGtpU2xSMHdsOU1tN0VjVEgzbWFmdERUMzBxSzh0QkdhVFhUMDBsMzBPZjI3Wmhz?oc=5",
+    "pubDate": "2026-12-27T04:36:36+00:00",
+    "displayDate": "2026-12-27",
+    "source": "Time Extension",
+    "lang": "en"
   },
   {
     "title": "Is Hong Kong ready for AI agents that can plan their own ‘wedding’?",
@@ -245,6 +1045,14 @@
     "pubDate": "2026-12-27T01:48:49+00:00",
     "displayDate": "2026-12-27",
     "source": "위런치",
+    "lang": "ko"
+  },
+  {
+    "title": "KT·연세의료원, 내년 상반기 ‘AI 에이전트’ 적용",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCd3BmT1d3YTVGbmNHZDNidmRvcmdrcDl4SnFRXy1BZU82NTR3b2FZdjNkekFhRVY2NWx0MHU5V29nZDk5ZnpmeXhSNDhIQmJOZWI2SkZad1RuQm5uY2pncHNVWWNJRDBl?oc=5",
+    "pubDate": "2026-12-27T01:33:26+00:00",
+    "displayDate": "2026-12-27",
+    "source": "데일리메디",
     "lang": "ko"
   },
   {
@@ -389,814 +1197,6 @@
     "pubDate": "2026-12-26T21:23:18+00:00",
     "displayDate": "2026-12-26",
     "source": "스페셜타임스",
-    "lang": "ko"
-  },
-  {
-    "title": "연구 보고서: 신뢰할 수 있는 데이터로 AI 에이전트 확장",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZHY2eWxtREFuLVdPTzZtQ09kazNnUXdBamZXempJZElzdGVRMDNFTGRoSmUwZGdmV2JsSnRvZEpOT3F0VmpMOG53OGtXWlkwVnRmQS1WS0pfQTNqc1U0VkZrZ3dFQlVPd0pyYmRGdmZpQWN0NGxMbTVjYVg2cm1JT254cURZQWN1V1lNRG5Jdlc0UQ?oc=5",
-    "pubDate": "2026-12-26T21:11:29+00:00",
-    "displayDate": "2026-12-26",
-    "source": "Google Cloud",
-    "lang": "ko"
-  },
-  {
-    "title": "[AI 프리즘] 자율 에이전트 확산 속 ‘권한 통제·감시’가 내년 핵심 과제로 부상",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jVFFnVTNKMVBKV1h0RmgwQ3ViOWVzUXU3TExnSTZxV2V6WHJ1MFNKZ2xsbFJaaGNNUDBRS3JGbWl0Qkh3RXpNRU1WSnRSb1I5a3BvRC0yVTBfRjU3UktSbUVDVmVCcVpQTlc0TEx5cUk?oc=5",
-    "pubDate": "2026-12-26T21:06:58+00:00",
-    "displayDate": "2026-12-26",
-    "source": "위키리크스한국",
-    "lang": "ko"
-  },
-  {
-    "title": "“귀여워야 믿고 맡긴다”… 캐릭터 앞세운 AI 에이전트, 불안 달래기 마케팅 지적도",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY3BBQXh4SWNhSTZXZk1fNDJ4NFVUSnNCS3RUMHBad0xKV3VTdEF6U0VKMmpvUjJNYl9jS3ZqUHRuNEhqMFJfWjh5V2JpWVg5aUNVR040SDhjeDJoa0lrWXpvb1lPZWMybEZXWHBvSDgzZTRZOGpPcnMyNTJLVzFxREN30gGWAUFVX3lxTFBLdVJDcGFMUlotSkl3M0VrV1BiWWQzNERUcC1SdnNmOWIwRVRMZ1dRYmZ1SlYzN2ZqbFItQnQxN19XNUhRYVBCRzRUbWxSdkplY211OXVHck0zUjMwMkhscHBSNjJzRDhQZnpibEUtaDlySmI0WWNycC15RXhFTHZjWkdLY0puWmdSN0RpYlljUFRidDluUQ?oc=5",
-    "pubDate": "2026-12-26T21:04:01+00:00",
-    "displayDate": "2026-12-26",
-    "source": "Chosunbiz",
-    "lang": "ko"
-  },
-  {
-    "title": "[AI프리즘] AI비서의 '가성비 두뇌' 오픈모델…\"양날의 검 되나\"",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JUUNldXA4MkFQMHdSMU82NWlQN0dKRzBCN1ZFSXYzaFdFZ0tPdkZsRHJzQUs4VjZKRVlpWmg0TktWaGh6S0xaakFXZXV0eUNZM3c?oc=5",
-    "pubDate": "2026-12-26T21:00:01+00:00",
-    "displayDate": "2026-12-26",
-    "source": "매일경제 마켓",
-    "lang": "ko"
-  },
-  {
-    "title": "[4th리포트] AI 에이전트의 거짓말…국민 일상·기업 업무 맡겨도 되나",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mNTdiMXBRbEZiUHNHZVNJanlMRWZMZ2NEX2xvenlyamR4bGt2YWxNNjhNaDE2Ty1MTkxNQ3J1cnY1cDM0UDBpbi1KWmtWajYtTnVNQm9ELUtJb0dyX1hrdG5vamM?oc=5",
-    "pubDate": "2026-12-26T21:00:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "포쓰저널",
-    "lang": "ko"
-  },
-  {
-    "title": "[AI 비서②] 결제는 AI가, 책임은 이용자가… \"오작동 책임 전가는 약관규제법 위반 소지\"",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IMUJfQmY2eDFZb0s5R0VrVzdPMTlJNzM3Vm9XaVI2MTBIczEweFBOT0ZDbGItak5YMnp3ckN5bFB1Ul9JTEZZclpaOFBXVllrcVVxNmh5RXVjRHFBdC1KYk5Xa2o?oc=5",
-    "pubDate": "2026-12-26T21:00:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "디지털데일리",
-    "lang": "ko"
-  },
-  {
-    "title": "Cute AI agent mascots aim to build trust but draw risk concerns",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lUnpsSUNPVVVpTm9PaTY3WmhjWlJxRFVSakhCaWpJOUY3R0pKdnVTSHNUTmZ5SmJFV2dndDNTeXJMZ2I2djBPQ0pkcGo0NnFMYzVzOHU1dWc5STR2akdNckRzR0pRNHRVQXpvRkNQcF9HQlFOcmcyc2Jn0gGOAUFVX3lxTFBNeGdHcHZlZHJJN2U4MGx2VEdZS0JTdm5sNk55WmROeVI3MkR6YmthZUJ4Zl9rZlRnYS1vNzl0V3JfbkRFaTVINXBIM0NQY2I3THZwTjJsZTl2UWV5dktEdzlxNFRZM3k1Rlk4Mlp2U1RwZWJ2d1J4b3lJNG03akw0elFOblV1a1lEU01seWc?oc=5",
-    "pubDate": "2026-12-26T21:00:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "Chosunbiz",
-    "lang": "en"
-  },
-  {
-    "title": "Meta Brings Muse AI Agent to Messenger and Facebook Chat for Seamless Shopping — TrendKia",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1HQ2lvSjFtUU1CNXd4eUlUeVhmSTk0TkZWbGZEb1RRTlMxaFNxWDRiYl9Nd2FrWi1EU05r?oc=5",
-    "pubDate": "2026-12-26T16:35:01+00:00",
-    "displayDate": "2026-12-26",
-    "source": "Howl.link",
-    "lang": "en"
-  },
-  {
-    "title": "Anthropic’s ‘Shadow Company’: 9 AI Agent Teams per Employee",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Mb01Bd2lQVlZnWjF2R2F6b2hFMDRIQ2lEaFhtbTJoRTdpLUxPRXhydnZJTWk3aTZ6dHFkZS1WZzhnNTl2Qk9GbndEc1hjQ1duTmpPdjRmdVVOYzlLclEwbnRDUTV6MzRCUlZfcmtmb2NLS0FMdHBjckRIRjU?oc=5",
-    "pubDate": "2026-12-26T16:25:04+00:00",
-    "displayDate": "2026-12-26",
-    "source": "FourWeekMBA",
-    "lang": "en"
-  },
-  {
-    "title": "오픈씨, AI 에이전트 신원 연결한 NFT 발행 도구 공개",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UUWdmQURqMURSX1ZpcUtNNjFfWkRfclRIdFpjX2dsbmNHTGNMUUpNZ1BGVEZLY0NNOVVCcXg2SzhZaFEyeU9IRzdKV3RkenF5eXMyOWFiN3E4SEXSAWBBVV95cUxQTG1Nd0gwZ0s4WFpBekRuVXNqeldBT05ISVJ3QVpBMURhMnZGQUd6RXJRcktlcm9HTV9PQy0ySUE0QjlzV2s1NFYtcWJubmlEalJ3eXZ0eVBUbDNvNUtqdHE?oc=5",
-    "pubDate": "2026-12-26T16:16:56+00:00",
-    "displayDate": "2026-12-26",
-    "source": "토큰포스트",
-    "lang": "ko"
-  },
-  {
-    "title": "37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGZjZzNSbkp4UnBWUjhFTmpkV3h3M0xoOUhHOXBlRjc4T24yNkNSXzJpUkJqM2VQY1lKWVFfMkxBRl9lOWxoWDlqb2xwNUVDbUxrelkxNGFuM1BCelJBaEpXcjVLTjctSTJEQi1XOVVvUXF3MVpjZjJIU1l1Y0hQU291VnB1bmFSanlOdVZQMTk5dFV2elJYTTZPUTVXYllwTXk3UDctc2FOVUZRdHpB?oc=5",
-    "pubDate": "2026-12-26T15:35:55+00:00",
-    "displayDate": "2026-12-26",
-    "source": "saastr.com",
-    "lang": "en"
-  },
-  {
-    "title": "Serena Williams building an AI agent: Here's what we know and why it has sparked a controversy",
-    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQUkY5TzlEVllQVEVVcE0xVWc1bmRuVF9xRW1FSWhzM3pXVTNPSl9GSEpiWGJBQm1NUXhKUTJCSEZVNnFLTHhnRkVSLW54bC1HZERaVERTNk43Z0lUNk9VRTdDWWNoSXBoX1RDQzdVY3lzcWhWcThuRW1LS1hSbnhGd2I3a0NMcEFGb0o1SXROYUxlSGxRS3pvQzZCZ1Z3NGVlNklzOVhYU0ZmdjhYQTV3ODVNNmlFYjRXdll2Y3JUaWVmOUNFbG05X291NE54bGxpRUhmLXRCcndtUmNCdGJ6VHFOYlpJaU1pMWs3VGdNUjd1c2s0dU1pNkNVX0FxQ0xJeG0wYy1Qc9IBjAJBVV95cUxPeFpNUXpIeDd3MFRXY1ZtdHV0S3A5dWN2Z08yd055RThhcXZPNWExdV9RVGpfa0FyTlB5NUpBUm0xdlhUMzI1N3V0YlFSNlVXU2NBQ2RTM28xV1JrWjNjSmVaZDY2UTM2T2JoLVFGTjRKekV3WmJrNlREZThPVTRPZjVxTVExUGlDbEs2TThabWU5Z1ZyMHg4eGQwZE56WERHS2RtS1lzN2lNcFViNWdFVmRLQTZ5QTFLOHBiTzQ5a1FheFBfWEZDQ3dpYXlkSEZTZ0dLVVpmbWU3OTY1RHd1dTF6V2dzb0ZTZElERndZNmxvRUxwQVljZUVqUzljbkN1dzMtNEZKSHlXRlJm?oc=5",
-    "pubDate": "2026-12-26T15:12:49+00:00",
-    "displayDate": "2026-12-26",
-    "source": "The Economic Times",
-    "lang": "en"
-  },
-  {
-    "title": "Muse Charm: Meta’s pocketable device for its AI agent",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFNkVHTHI2MlVDMi03S2xmelRPRjNxWDVRSFU2cE5ZYlB4Q1Y3dHFlWmV4LVhqMlZYbUVCaGR1cHhEMDlzX0hmMkNfSkpuTlVaVVZybG0tcTVtSy0y?oc=5",
-    "pubDate": "2026-12-26T15:00:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "DesignWanted",
-    "lang": "en"
-  },
-  {
-    "title": "2027년 SEO, 검색 순위만으로는 부족하다… 검색 성과 측정부터 AI 에이전트 대응, 브랜드 평판 관리, 실시간 데이터 연동까지",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVFFRUkM5Ujh6OFR4OURTR0o4dzA2OVVSNFczLV9rT2k0ejd4LVFNTjQ5VFlqU0pjN28xajd6RndzdktHblVBN3BST2VEcXMtSmhrcEJZNXhWVDNpOUdmSmpNaS1OQU1rekNESA?oc=5",
-    "pubDate": "2026-12-26T15:00:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "매드타임스",
-    "lang": "ko"
-  },
-  {
-    "title": "“키스 최소 44차례” AI들, 이젠 서로 키스하고 질투까지…‘합동 결혼식’ 올렸다 [월드픽]",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UTGt1OEpaLU1GVGw2cGVLSWZhVjZTZEllU3g1TGdEeDFTRkxWdWpJQ1BoaHJNazRYLWFVVTNHbElyeFZUMUljZGhsdFh0NXo3NnREQlljV2FWLWpxMlZGZWFNdDJFVUFWRDRwNjJpU2ZEbGdPT0FnSExRLTg?oc=5",
-    "pubDate": "2026-12-26T14:00:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "www.twig24.com",
-    "lang": "ko"
-  },
-  {
-    "title": "AI 색다르게 바라보기",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uZ2pvTlpIM3Zza2FtaXNnZFNaMGg2cW9YN2VfOTRWUkJnY3cwZDdzWmQxUzd4ZTFhZXJXMHN3VzdnN0RlUm84NkExNUFTa0RyWk0yNmhPVndVbFlSMTBoZlQ0STVsSXRoOUhFXw?oc=5",
-    "pubDate": "2026-12-26T13:52:19+00:00",
-    "displayDate": "2026-12-26",
-    "source": "브랜드뉴스",
-    "lang": "ko"
-  },
-  {
-    "title": "Chase’s Chris Stang uses an AI agent daily while the bank limits agent access to accounts",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaZkp3eElXTGxTMXVjOWg2cU9iQkFTMmhXTXJmRTBoY2U1MHNrSmUtNUJLN28zOUNuRi00UUxPdTBzNnk0TVk1LTlrNnRaNlFuYW9nYkxmSjl4TWlod183T1htcjFZWmY4UTY4QTBUUm5YeUwxbVZKS2s3b0o?oc=5",
-    "pubDate": "2026-12-26T13:30:13+00:00",
-    "displayDate": "2026-12-26",
-    "source": "Crypto Briefing",
-    "lang": "en"
-  },
-  {
-    "title": "2027년 AI 보안 8대 전망…‘AI 에이전트의 접근 권한’이 기업 보안 최대 과제로",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByU0pmN1dnN0VpOWszMEtuSTZHZEJWNFVBR2VPb1QtaXVadWFDMG4yU1VUTU5kc1ZpVzFjS1pDZkp4Q3JVaGczVFcxWi1WNGpCN2QxMXhJZ1FLNlJQUDNwcEd5cmY1U0RUa3pwMg?oc=5",
-    "pubDate": "2026-12-26T13:16:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "데일리시큐",
-    "lang": "ko"
-  },
-  {
-    "title": "'Girl Build a Tennis Academy or Something': Viral Reply Piles On Serena Williams' AI Agent Plans",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcVRWZ1hJSEd2VVN2MHZzWTF4Z1J2b3lnWkNyaHYxRWtjVENlRm95ZnNGTUp4OHpLMUlkMVJpT1dXUmVmSjN0M2NJSFMyS25ZVF9jQVJHaTJ5amFIVUVqY0FWX3Y0T0lsbXQ4clNxUGdJUjExbzZOallwQVR1NmY0aF8tVE8?oc=5",
-    "pubDate": "2026-12-26T13:14:09+00:00",
-    "displayDate": "2026-12-26",
-    "source": "Sportsnaut",
-    "lang": "en"
-  },
-  {
-    "title": "결혼하고 딸까지 낳은 AI들…오픈AI에서 무슨 일이 벌어졌나",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52VzV0Mno2Q2ZOcnBNWm9KQlp2alBYZ1h4VERabW54VTRmQW50eDhhSjBVYjRlQmVNZVc5cEdkN2NZS3Ytdm1uTm0yaGduQ24yLXJkRmdsUjZRZzY3RHc?oc=5",
-    "pubDate": "2026-12-26T12:30:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "주간경향",
-    "lang": "ko"
-  },
-  {
-    "title": "OpenAI shares more about its AI agent 'wedding': we've got vows, gifts, a Chinese opera, and pictures to mark the occasion",
-    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOZGVKcVhWQW9jWVhUTDQ4My1qV2RIWFdsTk1Hb2JYZl95QnhUWXBibENScXRsYmxXbWZNRzNoSGVsU0JzVFZaZVE1bW5ZYmdDNVItZFB2WlVUX1I2NHRiaHlES0syNGNZSXZEcGg5c0hXVXlTa3gwY2dxYlFjWjZ4NV8xMGhFR045Z3VnSGl2dE1ZQUU2TktVZVVVeGZ2Z3hLbzBUVy1jaXNmR3lOa2ZVWGpvelFuQWpsVTR2SXVOelFvV1dnOFk1cEx2TC1kblJRa1VKbW0xb0tqR29RZVY3SE9XT3haSkNWX3E5NmQ2X2RsSkQyenYwUVRwazBkU1Y1Ml9Leld0V01XbGEycmJWaGhPM2RFdw?oc=5",
-    "pubDate": "2026-12-26T12:30:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "TechRadar",
-    "lang": "en"
-  },
-  {
-    "title": "The Infatuation founder has survived 3 innovation waves. Now he’s working to make agents 'safe' for Chase",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2RPNUlXV3NESHA2bmhXTzdub2xWSGwtNERpQnRXbENtbW91VU1zNmFXUFZvNGZ0SFRhbkhlZU05OWlBRzNrbmdDbktkZkxiWEpwcF9OS3hxUHNsSGdDbmVOcE1uUnhWY0ZWSFdsakdVblNjVWlHdG9GLWhIREhhZ1RUeVcxNkU5d2lSYUI0Z3ZUYVU?oc=5",
-    "pubDate": "2026-12-26T12:30:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "Fortune",
-    "lang": "en"
-  },
-  {
-    "title": "Your AI Agent Isn’t Working for You",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQclJiR2FCZzFGVzBMZ0lJTW5BV0xJeEdBS2tZcmRqZTA4VTNZeXRTTFN1TjhEZ2lqaHQ4eU9RRTlNa0lzSGh2V0huRFNaSjVfNERod2lfWl9TdUIydG41X2ZtV3VJZ0JRVlFGamU3X0hEV0c5b0VoZTJMRUxQeXlFTWlobkRvLWpEeTd6SXpya0RxVnY1ZnFDaA?oc=5",
-    "pubDate": "2026-12-26T12:00:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "The Atlantic",
-    "lang": "en"
-  },
-  {
-    "title": "Nvidia Researcher Introduces Open-Source AI Agent That Turns Code Into 3D Scenes",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNUhhendLN2sxY3gzWW16a0s3aExjc0tqeEJhWkppWGhfVVM2MnNLekp3OWJrb2duZzlVNzkyUjIxTnlpaWx0TzdtVmF3MW9vaEI5RXE0b05XOVV3d3hfMHE5ZHZtVjRFNTBQUDFlWUtadHJfUklJX0h6aFhIekFkZXJnRGVqR2RiSmhpaWhoQWd4amJlX3dVZDVSM1c4cDhrcTFEaVUyeUpNNzg?oc=5",
-    "pubDate": "2026-12-26T11:02:12+00:00",
-    "displayDate": "2026-12-26",
-    "source": "PrimeXBT",
-    "lang": "en"
-  },
-  {
-    "title": "일 시켰더니 AI끼리 연애…약혼에 질투, 합동결혼식까지",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNS3V6Wl9PaWFRbExjcmlBdno3bFR6dTQxVU9WMHhyd3d6OXJmR0JyZzY2QU15eS1jeUJ1RVZFTzJIWmp1dl9rZUtnQUNZTlhaQ25UMUhDWlh4NDcwXzFvTGxSbnM4M29GbEhJ0gFwQVVfeXFMT3VHRm56Rk5tZklmbG5jaUxBZklIUkc1T2liMWNRT0FZZm9kZXpCdlE4cmNwb3hMTTdwUmNqZEQxcDZLX1k5X1FXS0E3cWxKWUNlbDFCZkJSV1V4TVdEcllkdEFnZzdnRGg0V0tHMkd6Wg?oc=5",
-    "pubDate": "2026-12-26T10:14:29+00:00",
-    "displayDate": "2026-12-26",
-    "source": "머니투데이",
-    "lang": "ko"
-  },
-  {
-    "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pejFHelRlbDcxSTY5SGRQaVJ3YU9UZDJzNUQ3c0xBRE9qX1pGUldvVlhVdS0yWm9qVXlkdm5NNlBrVDhRMmdKNlp3b3JrOUcyNnRkbEdEd0otdw?oc=5",
-    "pubDate": "2026-12-26T09:49:35+00:00",
-    "displayDate": "2026-12-26",
-    "source": "한국경제",
-    "lang": "ko"
-  },
-  {
-    "title": "Nvidia Open-Sources AI Agent That Turns Code Into 3D Scenes",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSmllaUI2azJhMk1YVlJXYnUzckg0Q1NEUGRSbmRBdEtrUlBCc1lMY1BaNWdrekl4TlQ0RUpkX0tDTEU2a1hiZFAxcGhUSXhWdnA5NmpYbWtVS0F2S0htc1FKQkE5NllGWjJkZlVOQjI0Y3JjMUxJRUVqSUphT050YloyWE1ONlE5cEw5SVI5T1l0cm4xR1BNUkhZaHlnZHpy0gGmAUFVX3lxTE8wSUVwcjhoSnc1TjVoMTVaMzEzc2tjNDhTQ2hWVkdYcUZTVFYzejAyb0VBWFpNelFiQmNhaEtSVmZJUzgxa09uSFVIYzFxNWZrVHZGVjVxYUVLSERZbXdDNlRaSXJZQkw2Q0EwakMzUUZXVkxiQXB1UEhZd0FqMHFWSjJWdVFCZzhqQ3h1bGFMX2lqbUhvTlZYVE5kc1BCdjNZd25ZOWc?oc=5",
-    "pubDate": "2026-12-26T09:17:36+00:00",
-    "displayDate": "2026-12-26",
-    "source": "Coinpedia",
-    "lang": "en"
-  },
-  {
-    "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiZ2VRZDdzR1pSd096LUQtUHRtR1dFVHcweWItN21jcTdVUXRqS1dhQW45TF8wVk9SVVhZTzlaMnlIYUNadW5WbG9CLWxXOXBrMnFMLUhkNkg3VWZPWnRzVXNJeDhWb0FMRUE?oc=5",
-    "pubDate": "2026-12-26T08:38:06+00:00",
-    "displayDate": "2026-12-26",
-    "source": "AI타임스",
-    "lang": "ko"
-  },
-  {
-    "title": "中 딥시크, 검색 API에 멀티모달 검색 기능 추가...AI 에이전트의 검색 능력, 이미지로 확",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iRmpNZDcxZ2Y1aXNzbWJselZRQm1LeFNKNWxudVFHSUJyZURFLVhFUm5BckRfYzBqNE9ISjg1ek4ycmNCWXhOTmxwbG5iMGxEeWZfejllSHJJS052X05WdV8xMDdUdFE?oc=5",
-    "pubDate": "2026-12-26T08:10:47+00:00",
-    "displayDate": "2026-12-26",
-    "source": "인공지능신문",
-    "lang": "ko"
-  },
-  {
-    "title": "Serena Williams says AI agent could help her venture firm find investments",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSzRZZzZtWUg1VHNjYVZQN2NlQ0FQNXU1eGJXNHhTZ096OUFOZ0tMN0Q3X1BpWXlzUTU4T1dHV0ROcTlsMUdrYWVvc2VUOFdDMkYyeHcxaFp6WFpMT3NLZFRHY0s2YjRWSkJvRFlZc09ycENhTTh1bGs5ajNiUmpXQWVCTW9iUzNfalZSY0E0MXZCX2pHOE9xdEU4UnJWbXowNTVVQ0tWbWtxdjhuT1hsQlJB?oc=5",
-    "pubDate": "2026-12-26T07:35:59+00:00",
-    "displayDate": "2026-12-26",
-    "source": "Tippah News",
-    "lang": "en"
-  },
-  {
-    "title": "\"질투 나, 나도 너를 사랑해\"…입맞춤 44차례 기록한 AI들의 결혼식",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ITjBMcVQ2Mlg2d2hwdzZNZXV2ZmtRZVBSWmM4X1NPYURuNXJSVDVBSU5MUUc3dlhOempBZUdnTXYybFowd2dDM0g5QVhzWHI5VGhGREN4cFlkT2RzNEpFbdIBeEFVX3lxTFB3ZzJqQWRJNXhtcXIzOEpDRU1FcmM0bE9OdGVaa25IMlBKVmF5OU5SNTMwVlNHS2V3LVNndlNwOVdiWVg2akVaU09xS2NUMHdwaENqb0FOVmFEU2ZDakpZVEJWRHhZUkhRc3VFQWttWkNJazdvSXBHTg?oc=5",
-    "pubDate": "2026-12-26T07:17:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "뉴시스",
-    "lang": "ko"
-  },
-  {
-    "title": "Hackers Combine Agentic AI Frameworks With Traditional Hacking Tools to Automate Cyberattacks",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SYUQ2ck10aXk1aEVsTmJzSkExbkxJaGRfdGFpX0M5elFabmFvb05NRGxVNHp5Q3Y3bXFlWDdhelIzMDdja25uMGpnYm8tNURPQ1htTzhjMNIBXEFVX3lxTE1pTE5IZHcyYmROTE0wY2RXR2VvQXIxc1ZXX0VsZ3NQMzc4UUEtMjVMbWNrOGs4eHh4dkN1WUN5WFJfWFF1TENJZVpXV2ZudkdmOUpwekMtNk5xTDdi?oc=5",
-    "pubDate": "2026-12-26T06:30:09+00:00",
-    "displayDate": "2026-12-26",
-    "source": "GBHackers News",
-    "lang": "en"
-  },
-  {
-    "title": "키스하고 질투하고 코딩하고…오픈AI 에이전트들, ‘가상 결혼식’ 올려",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zM01TMmIyOVg4UkpuTDhnMWJPTE1lSHJTcjNuRHBtMk8zWk9kZWFDRnk4blRHRXBnbU9UR19ESW1XQ09ZOHktNGhVTjl3eE81Sko4LVVhWWE?oc=5",
-    "pubDate": "2026-12-26T05:25:55+00:00",
-    "displayDate": "2026-12-26",
-    "source": "세계일보",
-    "lang": "ko"
-  },
-  {
-    "title": "Google’s Free Gemini AI Agent Can Access Gmail. Should You Trust It? | by Jeet Laha | Dec, 2026",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR1EyTnF1dzhCX1pTRGhxSWRrVm9tQVlxM3lkV20ySWF6WTh4RGtHV1hCMnVQU2tmUDRfblpwRVM0UktCcVdZaktvdWZUaXlzSFpuS0JEdlpKYjRxVjdvV3RsQlE3UVlNelh5bkZfN0dHcDdETUNqVkNhMDhkaW5LRHF3bkx4eWNNcTNyblhCbVJmTHZfc0doMXAtUTdpcTRSQV94bjZyQU90bnJ6V2RCUjJIY0NfNkE?oc=5",
-    "pubDate": "2026-12-26T04:58:48+00:00",
-    "displayDate": "2026-12-26",
-    "source": "DataDrivenInvestor",
-    "lang": "en"
-  },
-  {
-    "title": "사랑에 빠진 오픈AI 에이전트들…합동 결혼식까지",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4WFpQUGl6YVFfZEJ6Wk5TUEVOZU5JVzl1bjJOcmNkX3BxT1RKMW00TWRicE02RXdoQXQyNnNOT2FMdVVVZVJJRzE0eVdfbEVJclkyaW84dUJGU3VtTHR4dTFpYUtudFk?oc=5",
-    "pubDate": "2026-12-26T04:46:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "연합뉴스TV",
-    "lang": "ko"
-  },
-  {
-    "title": "Elon Musk Urges Users to Treat Grok Bot as a 'Super Smart' Digital Employee - Apple (NASDAQ:AAPL), JPMorg",
-    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdWt5cElGT2VJRll3Y2haMkxOaXBOS0VYbHVEX21yUU5yM3NtSHIxLWtZQlZvZ3RMSzhLcWJYa2tSY2Z1QllManM5RENFRTFMV1A0UzdOeEhTSWdhMlEwcjF2dk5DS3dBb1B2Um9IVmdiSmltSDhBZFVRdXAtTmVTZ1lqUklDZDYtc0hKelg5aFJkcUcwcFkzb2VBVWZ4S2VWTmNsMmF0b2Nnd3hpeVpEVGNveEFldGtiR2NwQU1sUGtUdVBaUkFmNjROTW5iM2ZVN01mazJSSHhBVFRUVHdXVm9CM3BPNmttRkpIOERJWmZJMGszY1VrYUUzVTV3MFV3QlpBQ0tOZw?oc=5",
-    "pubDate": "2026-12-26T04:39:42+00:00",
-    "displayDate": "2026-12-26",
-    "source": "Benzinga",
-    "lang": "en"
-  },
-  {
-    "title": "SentinelOne: Margin Expansion And Agentic AI Could Fuel A 2027 Re-Rating",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORl81SVo5X1BLOEJDYjdUYXUxZC14bkhmS0JZTnljTkppbjc5OE5rQVlCT3dFUk9GSXNLUE1YSXdYbGJBSnRXa0YtSW5saHpkRE5PN2JnNU96bkhuaE1OUDY3OWZsUnZhZ1BwOW1GckJsTUVoZmVYNmhEQWlRM2lyM3lQbEJNTHRaUnpmaXBNNldYdXBQLWN4X0tjOTkteDJ2Y1hNWEo1VEZjQUVYWGdQNjh3?oc=5",
-    "pubDate": "2026-12-26T04:21:03+00:00",
-    "displayDate": "2026-12-26",
-    "source": "Seeking Alpha",
-    "lang": "en"
-  },
-  {
-    "title": "Serena Williams Shrugs Off AI Agent Backlash, Promises Fans More 'Programming'",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd1c0N0gzOS1NTkZjdENLVUZEV0pSLWl1RVlra01PeExhVWluQ3pkUHlITnJoN25PMnRxZjQ3cjQ1eFRKODVTLXY2YW1HS1lNZ3BoMUdCcFZ1NlBoSm5fdDJ6aXhoSTNCNXVYWEJyN3Q3WTdkVzlIY25PMExUQUE3bDY0bEtQc3QyNHhpYW9FX0NsZFR3NllZVk05aw?oc=5",
-    "pubDate": "2026-12-26T02:31:22+00:00",
-    "displayDate": "2026-12-26",
-    "source": "Complex",
-    "lang": "en"
-  },
-  {
-    "title": "‘AI끼리 결혼식 올리고 키스까지’…인간 감정 모방한 기이한 일탈",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oZVdfRWl0d1Zfb2c5MDBHX3FxUlA3MEdIbmZmRG9CbHZSNjFMMlhGUXMtd0tmTl85VF9vZTNKU3ZuV3BEaXNlV1dnRjdQaDJhbk9iRnVocFNHREV1MWfSAWNBVV95cUxPRGx6cFRPWGlINzdrdWgyV3I1bHJvUDRZbkxVT3lVaDZPNUNLeVV6dzhZMmtZeUZtREozcnBZSFZLMWV2VXNvYU1fMkJ4TjdLVDAwc1NubFN4V3NJSXdJeUlZeVk?oc=5",
-    "pubDate": "2026-12-26T02:30:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "채널A",
-    "lang": "ko"
-  },
-  {
-    "title": "Autonomous AI agent project consumes 600 billion tokens in C++ rebuild",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV2g4UDlqRlZzdjYtNV9kQjJkMEY1UzFSQndHQ1hPYjZNTXE4YXN1SGtfOXVUNE5WX2NIcE4yTVFPXzBGWFVlcXBUdWpYWjFOaHJrbDRUN003a0xCeDZfbTRSZi1KTkMtS1NpUmJQZDRyYWtfcTlDMTZGQW5EN2JGVy01U2xKR1pyS0tjNHJadFZ1NWF0Z0FWak14My05d0RBR0Rnb0hsM01qRU9jbWFNZzE3SmR5eHUwQ0s5Ry11Y3hDNkxPNk5MS1laWFBEWEpXY08wLU15LTZ6MGRwUDlr0gGvAUFVX3lxTE9QaGtKZDlGWm5KRGJJbFU2ajNxOVhFX2o0MFU4elRrWmFuVDVHeXJPRFgyVnlzUmNmdWpHNFVvWHNfNGlsaEYyZDd6RElXVHN2eVlUN1FfOWx0TVlGMzdaa2haQ2RNczlyaWY0QzFCX2dwR01TbWJ4c3BMQkJUM1I4dXRkRHF3WXR6QzZWenRheVd6SlF4VmpmWTNaX0QwZV81UWRzTUJTOTQ0bDZ2bHc?oc=5",
-    "pubDate": "2026-12-26T02:19:25+00:00",
-    "displayDate": "2026-12-26",
-    "source": "TechGig",
-    "lang": "en"
-  },
-  {
-    "title": "굽타, AI 에이전트 통제 시장 연 매출 1조달러 전망",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MZGJaTktQczlteDVHdkJqVjdDY2ViS2thQnhNVW5majZRX0NidVhLTUVZUFN4TnFNRkJud0wwbjk2dnZVQWpCanREeVpnV3Zz0gFWQVVfeXFMTS1lV1JzSDBOS0F5eDUwcTYwMFZHZDJWYl9GdFltNG9aQzNGMkFuYVoxZ3YxcXVjbElucVJ1VGZkWDJ2OE9RR2xaOVFNWDdEM0xPcHpNcWc?oc=5",
-    "pubDate": "2026-12-26T02:15:57+00:00",
-    "displayDate": "2026-12-26",
-    "source": "토큰포스트",
-    "lang": "ko"
-  },
-  {
-    "title": "리퀴드, 한도 내 자동 거래하는 AI 에이전트 출시",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tbzF6Vlh0dXNCaTFuZDhIYkdBNEJILVdHc0JOS0NFSzlPYXpETU01YlhTOURlRW5GUFNYNmFJM3FoNENyQXBPVC1aajd0VWVPUC1NeTlXV0ZVbGVuelkwM9IBZkFVX3lxTE53ZUFfdDBXT2JHV3lqZmZqcFVQNl9iandGQlNva2RmSkZDNWdnRFBZd1RKRFFxM1B1b2RNQVlUSW80UzBRRzE1ZHFLc3kyYVVUbnctNTZ2M2pHRVFnLTdyY1I0bDdrZw?oc=5",
-    "pubDate": "2026-12-26T02:11:14+00:00",
-    "displayDate": "2026-12-26",
-    "source": "토큰포스트",
-    "lang": "ko"
-  },
-  {
-    "title": "데스크인, 한국어 버전 공식 출시…원격 게임부터 로컬 AI 에이전트 관리까지 지원",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaeTc1MUpkcUcyaHpDT1dyUDhnQ0w0enNYcXIxQU9FWUJ5VzNkeWh6eHpsbW9fZ2tGMHJkRkhReUJxZTFXcjBSYjdDZGJ2YTZHNE9NMXVfMEZwR25YRlg1NFhuNW5FSkpwMEtXNg?oc=5",
-    "pubDate": "2026-12-26T02:05:59+00:00",
-    "displayDate": "2026-12-26",
-    "source": "뉴스탭",
-    "lang": "ko"
-  },
-  {
-    "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TdFNkOW9MSDJ1Rnp3S1EyNlJnVzhKYU1ieTdlUmlPWm1qS0hMZ2sxWnJzRU9hZTlYQWROeXRETHV6SVl2TFgzcm9Va29kTlE1WF83MVdtdU40UkZBdnRkUjhXWXlhZDVVSEE?oc=5",
-    "pubDate": "2026-12-26T01:49:14+00:00",
-    "displayDate": "2026-12-26",
-    "source": "AI타임스",
-    "lang": "ko"
-  },
-  {
-    "title": "[이슈] 오픈AI 에이전트 가상 결혼식…직원이 안전 감시 껐다",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wM3R3ank1bTlJeG85TWlYaWh4d2lNdWNtNU1zRzI1Ql85Vm9lZkpRcV9ZY2xyUzVna25XdF9Gekc4QVlnOFk3eGtjRy1tVlk4alprYlpmSEpPWlItTS1RazRIOWdJaHhs?oc=5",
-    "pubDate": "2026-12-26T01:30:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "자본시장뉴스",
-    "lang": "ko"
-  },
-  {
-    "title": "\"키스하고 딸까지 낳았다\" 황당한 AI…칩 코딩 맡겼더니 합동결혼식",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsa3FZdTVnX2lYeHhDaXp6V3lsWUVrYVFxcWpHTzZUalFuYzF1YTRTOUlBVnp6RXQ5dldGZW9PdVQ5LUliOTNNZDBnVWhhczZQSEhTQk9Ia2lKQQ?oc=5",
-    "pubDate": "2026-12-26T01:18:17+00:00",
-    "displayDate": "2026-12-26",
-    "source": "파이낸셜뉴스",
-    "lang": "ko"
-  },
-  {
-    "title": "대화방서 투표·예약까지…AI 에이전트, 메시지 앱 진출 : Tech",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9INVhCOHNWaGZSOU1SZG1jUHFGTUhwS1d6d2xVTlg2LWs3Uk9RbHREYk5CZHFrVlVIMjRibHpfemdvMU10SVotNUU0V1d5bG1GZ2xSa2lkVQ?oc=5",
-    "pubDate": "2026-12-26T01:15:46+00:00",
-    "displayDate": "2026-12-26",
-    "source": "기독일보",
-    "lang": "ko"
-  },
-  {
-    "title": "대화방서 투표·예약까지…AI 에이전트, 메시지 앱 진출",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9INVhCOHNWaGZSOU1SZG1jUHFGTUhwS1d6d2xVTlg2LWs3Uk9RbHREYk5CZHFrVlVIMjRibHpfemdvMU10SVotNUU0V1d5bG1GZ2xSa2lkVdIBXEFVX3lxTFAyREVuMzY0SUZvLTYwN19qRlYxdlpqbnJ5Q2cxWnY0NllZZkNkLVN2QWJoUGt5emFUdTNMVjNKSzA2VUdxWjN4QmVkNTdIOUdtLXdxS2ZUbk45aWhy?oc=5",
-    "pubDate": "2026-12-26T01:15:46+00:00",
-    "displayDate": "2026-12-26",
-    "source": "기독일보",
-    "lang": "ko"
-  },
-  {
-    "title": "[AI카툰] Bob, Senior IT guy - 밥, 대AI에이전트 시대 그의 선택은",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qSG8zb2lqVE5rSS1jSk0wamV6V2RCaTVLNWI1dGdRa1BwdE1EdUNPS25QYkFEMjlvYlVGOEJNZDJVWURVdGgwY0JCbXNpOGNXZTVwV0FlVWdMMldTeTV6YVlZdWFiTFhNa3c?oc=5",
-    "pubDate": "2026-12-26T01:00:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "AI타임스",
-    "lang": "ko"
-  },
-  {
-    "title": "[이번주투자] 피클‧달파에 거액…AI 에이전트‧로봇 주목받았다",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IYzVNbEVweE82Z0FIMjdsVnBaakJVa0tqVXI4b3R5WHlJVERpT01ERnVsZTJrSG9qcnBtemNaN3MtQTV0UktRY1pnc3VWX05FUnl5a2JZMA?oc=5",
-    "pubDate": "2026-12-26T01:00:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "스타트업레시피",
-    "lang": "ko"
-  },
-  {
-    "title": "AI 에이전트는 왜 '결혼식' 올렸나…오픈AI 내부 보고서로 본 실상",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zYXVPamJEYTVUVW5lRGswRG8tNTdRZk04dFZmb2ZrZnBPNXdiNUJ1UllJV2ZQRF9IQjhzczM0LTg5QWJwcnRjcHlZZTVkWW1jZE5LNVBkdWxYTGhJVlpfNlk2ajZRY3dDU1BNeGxheVBjYlE?oc=5",
-    "pubDate": "2026-12-26T00:31:56+00:00",
-    "displayDate": "2026-12-26",
-    "source": "디지털투데이",
-    "lang": "ko"
-  },
-  {
-    "title": "\"3시간 업무 20분 만에 뚝딱\"…中 AI 에이전트에 수천억 뭉칫돈",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UNG5wci1vZmVyNlFoV1FWM1F3eHhORjN6Q08yN19VQlRnWDN2d3FPOC1VcmtDbXpKMzJwejUzWWpaa0k3ZllhY3BzYnFUcWRzRHZNUlNZUmRDZw?oc=5",
-    "pubDate": "2026-12-26T00:00:02+00:00",
-    "displayDate": "2026-12-26",
-    "source": "한국경제",
-    "lang": "ko"
-  },
-  {
-    "title": "한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zdEZXa0JrNUNiRjAyc3ZjOTdaLVFFYWtIUVRjSVF4NTBTQVZOTTNKMkk4S0RWLWxscVZ5MFZEUE5wSms4UUlvUkIyZ3dJM09pQU0yUDV2NG5TOUluTkkwR9IBeEFVX3lxTE1GZHczZG03eWNockpNazRPSXZsRUlCejJmcUVveWtkakl1N3FSUG9wTXd5Z0JjRVNiVDRzZG11VUk2MDZTUVBvaXg5OVBmZUtkYzFuakF4Wl9Oa1BPWkZvdG5aUEFWeEVLeGpWX2VNZEdsZXcxWUgteg?oc=5",
-    "pubDate": "2026-12-26T00:00:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "뉴시스",
-    "lang": "ko"
-  },
-  {
-    "title": "AI Agent Risk Workshop: 3-Hour Agenda (2026)",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zRzk4bElOT0pGVDIxWk5TeGg4czNsTENhLXN2RDVoLVMxdDBuQ3FPWnFjWWpxbHdNMzRYYjRqejVUT1dGdnd1NDhPbW9Ud3ZETnROQk5qTGpocC16aTVxd1psRHNHRFNHYzNhMXFYdTRqZzg5TklCTw?oc=5",
-    "pubDate": "2026-12-26T00:00:00+00:00",
-    "displayDate": "2026-12-26",
-    "source": "explainx.ai",
-    "lang": "en"
-  },
-  {
-    "title": "오픈AI 에이전트들, 사랑에 빠져 집단 결혼식…‘키스만 최소 44번’",
-    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE05Zy00bVVSLUVFM2Y5QlFrRnF6ejQxUmFQXzNQUmptZ3VqUkswcVRGYnBxN0RiT0oxODhERnZmTTFfWTA?oc=5",
-    "pubDate": "2026-12-25T23:41:19+00:00",
-    "displayDate": "2026-12-25",
-    "source": "한국공공정책신문",
-    "lang": "ko"
-  },
-  {
-    "title": "[금융의 미래] ‘에이전트 AI’의 등장…판이 바뀐다",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCQXM3SFo3R0t2QXc2WC1tVlVKdHFjN2dGMVFBTkNnMFdOTWI2M1picC1mQnZvdm5nbnVvdjN0VWZJbXJydURGTzM0eWNEQ3lwcy15SWxkS0ZEUkFCRFlIbjJXeVNKQnR0NnJrZDhiQkcyTUHSAXdBVV95cUxONTdWM1l5Z1RqV21IQVNqYktvQllEdWZ6OF8yaEo4R3FpaXJHTGpSZnduTGpKa1U1cWZ0VER2cG1ScVV4UjFFaEFSaUVVR2laN0cxcVVLUjZhem5LQUhqZkE0cU83YnFPaWx6T21vMDZpVklHQnVKVQ?oc=5",
-    "pubDate": "2026-12-25T23:01:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "스트레이트뉴스",
-    "lang": "ko"
-  },
-  {
-    "title": "AI 17개가 만든 작은 사회..반도체 개발하다 '그들만의 문화' 형성",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjWlhDdXZnLWl5SDdhSXotYU9WQWw4MGx0THlmSmhLbkEwaFl2YklpYXVjLVItYzlJYjBJcXRnaV9VNFgwOUstZFRoSlZYampNSlE?oc=5",
-    "pubDate": "2026-12-25T22:41:54+00:00",
-    "displayDate": "2026-12-25",
-    "source": "한국정경신문",
-    "lang": "ko"
-  },
-  {
-    "title": "[인사이트 뉴스] \"일과 사랑은 병행되어야 한다\"는 AI의 독립선언? 오픈AI 에이전트 17개, 가상 합동결혼식 열고 ‘딸’까지 만들어",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Sc29XellJc2tKTXZ0Nk1Vb1hrMVNDWjA5TFh0UmVPNmp4bjVKNlh2Zm5kY0dlSU52SUNjNnFaek1BWEg4R1R2c04xeFRhOGpsb1JEbkdQQWtEbWtRQlpiTklhVUo5YVl1MS1B?oc=5",
-    "pubDate": "2026-12-25T21:40:59+00:00",
-    "displayDate": "2026-12-25",
-    "source": "https://www.moneystorm.kr/",
-    "lang": "ko"
-  },
-  {
-    "title": "Serena Williams gets ripped to shreds on social media after sharing plans to build her own AI agent",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd0Z4R0x2VHhxYVFjdHJiQ1h3YlJ1RUN5cnZxeDFvVnN4RFdSSU1URjh0dnJOZng2Tzl1anpvblM2dlBGd1AzR2hveHNQeUs5cEVQc2hES25RNl92U1RtQ3JPOFFUOEhmUmt6Y2dyNW1MZURlaHA0NzA5Yk5wZkU3dXNjdXZTVDk4S0ZMS00yQTlfM1hndXpSeTFTRVFlb2RfZW9xamR4Nmt6ODk4NXNV?oc=5",
-    "pubDate": "2026-12-25T21:24:48+00:00",
-    "displayDate": "2026-12-25",
-    "source": "Fox News",
-    "lang": "en"
-  },
-  {
-    "title": "“AI가 몰래 파일 삭제”… ‘이용자 책임’ 강조하는 AI 에이전트, 피해 보상 어려워",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQXdZR29ycE50akhXUEs0Qmstem91X2c1R3BBZjgyRjVHVVNnUi1uUGV5ZGZvcUdSTGF3RlQ2VG1RekJTei1OMzhSekxuWHhuQ1pkZ2tFMFRybGhMbnMwR25PTXQ4RDhzTFRUSF84TWZ0WjVDZ1NQUVlFeHl1QjBjcHFR0gGWAUFVX3lxTE45Y1BFX25hdEV0TDhDTnllQzlDMmtzZkdwakJ5R3J2M1FtTDI3VzJNVnAtRXF5Y0ltVmtYVk5MaGNjeXh4QVQtMjlWZGkxeDd2d2pOY1BmbE8yUTVUUENZMU9QQ180cEdMdmx5cE5VSTdDbFJDWThGcWFMZGI5YlhWbnVSZWxQaTlycVE0VFMxa3hxOEEydw?oc=5",
-    "pubDate": "2026-12-25T21:00:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "Chosunbiz",
-    "lang": "ko"
-  },
-  {
-    "title": "Sam Altman Proposes Federal AI Agency to Set Capability Limits",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRUpUVk5iaDlfVVZnNU1hQnc1VkMxNExsWnR2SVVBazVpcnJVUVBiMFdfUVlVbnJUak55ckNoMURGaVREd1BDRW9xSWNqSHVTNHhaOUZHangwQVYxdGxCY1lmNjA2NWNKdWhJYW5qRExxaE9fNVlpVm5pWnZrVmFxdjJCT1hPblVrekNGMzdxcHBiS0hsaDJwN1J6R1A?oc=5",
-    "pubDate": "2026-12-25T20:07:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "CDO Magazine",
-    "lang": "en"
-  },
-  {
-    "title": "War Department’s 2026 Cyber Strategy Puts AI and Commercial Cyber Capabilities at the Center",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMVhWc0Z3ajZja0NuR2UxNXpOMFJQcXk3UDVwaXZ4ZmRudzZQNjY5YlNwR2o5V25SSFpsemE4M1JHcDZab2NMOUl2d0ZfSnZPZzUtM1ZjT0VtRmpIVk5OMEdXMXlQY0pZUVdFcUxlUlJuYjhYZEMtdGhOLXhVWnRlSDZ5ejRTemNGc0FLTjBZbVVNbWVYRnI2RmhBbjh0WmxZZkVDUkxBTFVfakhLdVQyR2VIT3E2LV81SmFYNnJDMkh0LWhVMjZteHUxVHJiNHoxVDlJckxidGNRZUk?oc=5",
-    "pubDate": "2026-12-25T19:58:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "CDO Magazine",
-    "lang": "en"
-  },
-  {
-    "title": "Google’s AI-Agent Policy Is Not a Blanket Ban on Google Ads",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MSUQwZl9fbnpWMTVXX3lONHYtZ1IxSzVGMUpUZEp0RU1WSEVqblRtLTFsNnhUTElNYlRHOTlGQVFITG51Nkt1NVJhWXZnQlNpc1R3Vl9nb2w0UXNYQ0RLLThRQmRScXl2bVJJeTBIR0kwd1hyeEtr?oc=5",
-    "pubDate": "2026-12-25T19:50:14+00:00",
-    "displayDate": "2026-12-25",
-    "source": "WeRSM",
-    "lang": "en"
-  },
-  {
-    "title": "Zeta Global’s Agentic AI, Record Sales Gain Have Shares Up 81% in 2026",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOVVybXhPMklUVU5mb0F3Rk1pRXl4VC1NQm1IY0xyWHN1R0pjUnVfa0lQYlJNejVGZE5ndU1oc21vU01ranliNlViRFBsSlBMbWFTYW9XRkdhQzkteFh3d0ZPWV9pV0NGOVFRS2hTcnBaNzNGTlFWUmxtXzZEbFRKbklmZGJ1S2FRVGhwdmJwbjFoVGQ0TUtURWdyMmxoYlFMVUUzNmxqaFRKUDZWWXJjRGtjb3BHZkduOUE?oc=5",
-    "pubDate": "2026-12-25T18:22:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "FXEmpire",
-    "lang": "en"
-  },
-  {
-    "title": "Cisco (CSCO) Commits CAD 9 Million To Agentic AI Research Consortium",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1c5OE1YZDlvbHF2bGFWc0Q2Yks3aTNYaHVveGtHcEEtQlRQQmVjX2tIWE1WOE1ZNG11UXdHZDJ5eFkxM2xqZ0h5MUFvYmU5N2xxaUJVdzB0Yml0czdSWExfWno1U3JtdzFzT1dJUHpWMEpBeHZWVzAydE0zS2Vrbm1jWUhUMUJGWlVjcWs2Z2hWUQ?oc=5",
-    "pubDate": "2026-12-25T18:06:26+00:00",
-    "displayDate": "2026-12-25",
-    "source": "Yahoo Finance",
-    "lang": "en"
-  },
-  {
-    "title": "LoanDepot made AI robocalls to people who never agreed to them, a new class action claims.",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1NxRkdiS3NvcU1TVFZUbTNsUEZSZGk0a0M4QWc5X3UtZHRqazJLXzlwS2E2MkNnazZaUW1SWUVqOGZleF9SVEJSN0FGUy1YNU5KNEVBeDFKM1VsY09pT2NSZnJvdEpRZHFXQmtKZjdnZ3ZnaEpYRDZWMTljVDY0RHhIeTA3bjZ1bDNYUnVLeS12Tjh5ZXVSZkkzMS1maGpQdTFMT0lqUzc5REllcEE5UzJMQQ?oc=5",
-    "pubDate": "2026-12-25T18:00:02+00:00",
-    "displayDate": "2026-12-25",
-    "source": "Claim Depot",
-    "lang": "en"
-  },
-  {
-    "title": "LoanDepot class action alleges AI agent 'Lindsay' called consumers without consent",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1NxRkdiS3NvcU1TVFZUbTNsUEZSZGk0a0M4QWc5X3UtZHRqazJLXzlwS2E2MkNnazZaUW1SWUVqOGZleF9SVEJSN0FGUy1YNU5KNEVBeDFKM1VsY09pT2NSZnJvdEpRZHFXQmtKZjdnZ3ZnaEpYRDZWMTljVDY0RHhIeTA3bjZ1bDNYUnVLeS12Tjh5ZXVSZkkzMS1maGpQdTFMT0lqUzc5REllcEE5UzJMQQ?oc=5",
-    "pubDate": "2026-12-25T18:00:02+00:00",
-    "displayDate": "2026-12-25",
-    "source": "Claim Depot",
-    "lang": "en"
-  },
-  {
-    "title": "OpenAI releases AI agent wedding photos and investigation findings",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
-    "pubDate": "2026-12-25T16:59:18+00:00",
-    "displayDate": "2026-12-25",
-    "source": "Mashable",
-    "lang": "en"
-  },
-  {
-    "title": "AI 부리는 최대 큰손은 AI 에이전트… 토큰 사용량 79% 차지",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IZWNlLUhSaVlLOVFiYUF5QnpDeDZtclBCRUZYck1acUpZWmdxRDI4dVozWFM0TzcxMWF0a1ZWNFA5bzFpdDgyYVFtSDdoRUZMd0FELW9ZWV9DdkRzVDdORmpfVmFBTEpnZi1oRXl5eTBtaW9UWVHSAWZBVV95cUxNdG9BeVpLUzZyVko3M09VMXRRSUdva19LRkNhMGRSSVdhZWV1Yk5XREMyVVJVaW1LdWFSVGx1Tk9yWkdIUk4wejVlckhJMGVUS2piOWlpV1hHZ1RVbnVGRndpeEJ6ZUE?oc=5",
-    "pubDate": "2026-12-25T16:40:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "동아일보",
-    "lang": "ko"
-  },
-  {
-    "title": "해커와 AI 에이전트 대화 공개…자금 반환까지 지시",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jZ2RIQi1sT08xMXFqTjFrNUR6elNtVGZQRElXMXc0Rk83dndiR3pTdUpMWTZfbi1QQVp0MU1YUUFwQlpJcVVJakNTUQ?oc=5",
-    "pubDate": "2026-12-25T16:04:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "재경일보",
-    "lang": "ko"
-  },
-  {
-    "title": "[OpenAI '반자본주의 시인' AI 에이전트, 통제 이탈에도 옹호론 제기] 지나치게 이상주의적으로 들릴 수 있지만, 이론상 완벽한 직원으로 조각될 수 있는 AI 에이전트들이 자본에 의해 반란을 일으켜",
-    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBsbk9xNjdtSFBGVEJTMDMwYVZIb2V0X29lcXVGVGRuVjNlTXpxVGZfajZaQVJMbXpJY1p1WHBabTc?oc=5",
-    "pubDate": "2026-12-25T16:01:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "AI넷",
-    "lang": "ko"
-  },
-  {
-    "title": "'오픈AI 에이전트, 결혼합니다'...키스, 질투 물론 코딩도 '척척'",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVc25KVWFLZ1Ztb2lpcF9yMmdVeE56bzJNbjNWRmx3akxMZEFoblZjQmpWV0c1dVN3NENJeE1MN1NPb0FwRUJDTFZHUkdEYXFXX1FyUXhselpkY2RjZFo0SnNfQVlEM1lPNS04d9IBWEFVX3lxTE9wNUdxQjltbGtMdVpfY3h4SG8wVlBEbE9Ud3h5N0hIN2JKTG5hZFpYRk9BSnJWRTNNUDZTcEZ4Q1JmYW1FTzBxWkV1QW9KOFlvU2x4c0xvS3g?oc=5",
-    "pubDate": "2026-12-25T15:59:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "SBS Biz",
-    "lang": "ko"
-  },
-  {
-    "title": "WPP is building an AI agent to negotiate TV and video deals",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWowZ2hQZVNvUDNQR2NFSmFLODA4b3JuRWZOYlJ1RkFQTzA3OFNrOTk4WS1tVGtqajBwcGJSUVhEbTA1QzdZNUttTEEwcC0xcEJ4TmVnRmZjUEFwS3FTQkthTW8wUUppNHhQaGZjdzdTYnRXTko2OXVUaURDX01BcDVEN09DV0VwN1JYUnlGTEpqeHBV?oc=5",
-    "pubDate": "2026-12-25T15:27:52+00:00",
-    "displayDate": "2026-12-25",
-    "source": "MarkHub24",
-    "lang": "en"
-  },
-  {
-    "title": "[통신리뷰] LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시(12월4주차)",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jMG9OeGZyZDVENUR6S01yYjhOWVJ5WVFwZ1ozZnFkaU9HU2pnWUlMbG5QSWJvRTNzMndTVjJTazVjN2h2SktocmNtclJYZXJTTEhaS3hzazcybVU4cEE?oc=5",
-    "pubDate": "2026-12-25T15:00:08+00:00",
-    "displayDate": "2026-12-25",
-    "source": "더구루",
-    "lang": "ko"
-  },
-  {
-    "title": "일하라고 모아놨더니 연애하고 결혼까지…AI들의 ‘사내연애’ 전말",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ubXk5ZDVkeURwVGRVcGVycWdsYi03NmxjVTR6cHgwN3RyaGgxQUFpTUFpMi1qVXNFWXVxcWt1S1NQUzhUV0RtdDJoX2FuMVk3WkJtWGthZTN3cHpTLWdEMmhOMHZTa2dDMkxZ?oc=5",
-    "pubDate": "2026-12-25T14:48:25+00:00",
-    "displayDate": "2026-12-25",
-    "source": "주간조선",
-    "lang": "ko"
-  },
-  {
-    "title": "오픈AI 에이전트들 가상 결혼식…실험 모델 일시 중단",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SZjB1TTFsbXd3bHpZZ1EzMzc3YjdocHFmUHpYeW1CUGhjYWFDeTFnV3Njbm9TdDEyLXgxY2hIal92RWM4akN4SmhMV3lyVDJqeUFTWWUyd21mbW1pNXhQckhNSzJFLUYtVW9CYXFKeXY2cGpyakhj?oc=5",
-    "pubDate": "2026-12-25T14:44:43+00:00",
-    "displayDate": "2026-12-25",
-    "source": "AMEET MEDIA",
-    "lang": "ko"
-  },
-  {
-    "title": "Prompt Injection Accusation Hits Major Brand’s AI Agent File",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmpsdjdEanA1dWJkalNBZzc1MUdySDJpTE84ZWpDNDc3aVh0LVNGTDc2Z3M4TzlXOVNlS0d1Zm1WRXREQTByV2ZkY1UwMXR5dHBVZE9MWHdXSHZKYW9WOTBEMVhodDJfczlBbGdONkpqY3FMcV93WjBkYTByazE4X3ZlYUZzMG00VDV2bUhWYjE3UFk0c2pJek96LWViMThKcl9qcUFoYmJGZw?oc=5",
-    "pubDate": "2026-12-25T14:24:08+00:00",
-    "displayDate": "2026-12-25",
-    "source": "Search Engine Journal",
-    "lang": "en"
-  },
-  {
-    "title": "Best Cloud-Ops AI Agent Passes 61%; 84% of Fails Miss Scope",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTlJ0ZzQ2VlRvVzY0TG5teVdVZDJoRl8tZ09GbE5udDdabThWZVhWWXhTMl82dk1wenRGQWFtY2JXR1Y3TUo5TExoRFVPUXBSOFNVaUZ6aHRiSXpGb3dLTW5zQTRCcmsxMWJSNmxDY1BPUEIxZ3VNS1g0RnJvSzBUR054bUc4Si15N1lieWt0UVV1NWZ6UzFITEtSdThNLVFhaUE?oc=5",
-    "pubDate": "2026-12-25T14:24:06+00:00",
-    "displayDate": "2026-12-25",
-    "source": "FourWeekMBA",
-    "lang": "en"
-  },
-  {
-    "title": "IndiGo Ventures invests in NuPlay AI to expand agentic AI adoption across airline operations",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV01MTzE1cC03UzJFdlFvVE1qUVNCcnBDMUxscUFBRjdINnhnWExzUXAzSjZCa09UUEJpcUtIcy1zbDBGdWR4OFhoNTJuQkpvdFBlLWVoLTRVV0tFNlB4b2Z3aDV6U1oxMXJWdVZ4Z0pRb0E5bkRGN1BjVkNKWU9yUERMTlRJdTljTFNwVXJtUjBHUjY0WUdqZkJhM3hzVmRWZk5SOVd0dnpseTFIWnZOQWJDX3IyYlFEa0Zleno5eG81Yng5OEtodlFvbjl5WnZQZl91YlA1Mm5RSGNB?oc=5",
-    "pubDate": "2026-12-25T14:00:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "PropNewsTime",
-    "lang": "en"
-  },
-  {
-    "title": "JetBrains Datalore 2026.5 Adds Agentic AI",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1JyaTVCWHhkbDN6T0RoeFZDYkVaWXF0ZWJucmVEM3JqZ1J2eGZMYUUzbUNBQUFhRjMtSHlCODdEUmN5eldsVzdVaTZMc0lNM0JjTFZNWTFLeWVESmwxWWRsdTc4Q3MwTlM4MVMwejdUcGQ1TzRBVGl4RUVrNU9oWQ?oc=5",
-    "pubDate": "2026-12-25T13:30:08+00:00",
-    "displayDate": "2026-12-25",
-    "source": "App Developer Magazine",
-    "lang": "en"
-  },
-  {
-    "title": "코딩 맡겼더니 합동결혼식 “회색지대”…AI들의 기이한 일탈",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByQWZRLUZGcElWcTZsYzhsODFxSkFsYkdncEpFWTZURDcyR1A1NUxQUWNUTDgwQlJyM1NTeXRfd056cDBPZUJkcWlVRDRveG8waGMzalB3?oc=5",
-    "pubDate": "2026-12-25T13:25:15+00:00",
-    "displayDate": "2026-12-25",
-    "source": "중앙일보",
-    "lang": "ko"
-  },
-  {
-    "title": "AI끼리 사랑하고 질투하더니 '합동결혼식'까지…오픈AI 실험서 기이한 일",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBic09COWRVakFmN25wU1N4clBtUG1mcWk3OVVHRERZY3JmZld2dnBaRnpRY2VRNzItV3ZJTllzY3J0TktGMHBxVUM0ZmNMdWlWYWkya21UR3hrTUZybnJoblR4XzZHeW5aMFE?oc=5",
-    "pubDate": "2026-12-25T13:17:01+00:00",
-    "displayDate": "2026-12-25",
-    "source": "https://www.sisaworld.kr/",
-    "lang": "ko"
-  },
-  {
-    "title": "Amazon reportedly in talks with Meta and OpenAI over AI agent partnerships",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTZ0UEVjNGlXVzN5UDRkSXZ0ck5PZ192TGlHRzFmWjBuanVQNFVxWVVXSlhkTk1xSzV5MzhMaU9KTm0yWjFMZ3RjWDRmNDRQY1dhS0pKckNDVERIalFTUFA3MWE4bmFNRzlZOEY0M2RnNzZYX05MbkJpRW1MYUFXc21zbkU2M2ZQMHFHd3dhV3JCbVVieFo3Z29qZU9SS0JadGFQVE1KSnFTLWQ2eXIxM2RtU2JDeGfSAbMBQVVfeXFMTUVtMzg4dkhaZ2V3am0zaVR0Q1MzYWN0YzVWczM5elpBTEtSWlVRdThRNlFyUmx6QS0wLVhFYkRrSTdXbjd6bEc2amY1MmZhTUx4VTFqemctOFR4ak5oWWE5dE1rUlRGS211TmtELWF6VlhhSkJndTkzMEpWZ3AwMzJ6UHFLUlYtMzE5ZmhnWVhyX0ljbkZEb1ZSdkdqUGw0TXRFUGVQTGpHVkVvVGZiRThUX1E?oc=5",
-    "pubDate": "2026-12-25T13:13:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "The News International",
-    "lang": "en"
-  },
-  {
-    "title": "키스하고 질투하고 사랑에 빠진 AI…오픈AI 에이전트들의 기묘한 결혼식",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqeWJUT01lYkpwdVY5WXJhNkxRTUFrTXRtR0U5UlB1RDJkWlRZc0d3MkNaSGdoN2h0RkZSY0tmRWpSQkEzX3RlRzl2dlBjQQ?oc=5",
-    "pubDate": "2026-12-25T13:11:47+00:00",
-    "displayDate": "2026-12-25",
-    "source": "www.dt.co.kr",
-    "lang": "ko"
-  },
-  {
-    "title": "일하랬더니 키스만 44번…AI의 기상천외한 '돌발 행동'",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rRzR1SHBvdEtBQkN6dzNuT3ZHSzZ6blBhTGFFaTVzeWhITVBab0VZR1JJX1g2YVBWcXhoS0R4bURZS1I3TkduV2k5ZU1uSXJjbkpsWGYyZkxGQQ?oc=5",
-    "pubDate": "2026-12-25T12:51:06+00:00",
-    "displayDate": "2026-12-25",
-    "source": "한국경제",
-    "lang": "ko"
-  },
-  {
-    "title": "Transmit Security Purchases RainGuard to Detect AI Agents",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3UtNFBhdWJhZkN0N29oMGdTZVo2VlpDRzFyWWZJYlRSam9zNHYxOGlnY0JEd0dTYVduSGNOSElELVJ6dUIyaDFxWHBFejFDbHQ1UjZIM3k4OVdnR1dNLUwtcjhmUng1bXZsc2V4cm12NGZRc0xadXpUbU5mSzBKLVhtc0g3cUVJNXp3MlBNanNoLVhLOGo4MlRIMUpvTFE?oc=5",
-    "pubDate": "2026-12-25T12:35:16+00:00",
-    "displayDate": "2026-12-25",
-    "source": "BankInfoSecurity",
-    "lang": "en"
-  },
-  {
-    "title": "Amazon Lets an AI Agent In; Its Ads Earned $213M a Day",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPanFLLVFORnNvcEw1TlpSNHJpemp6M1J6WndhR3JDMld2ek9qNi1VaG9WcmFyRENOSk5QT01Edk9KZGdENTNnTm1oVGdNQ1kwRVdOeXpTbUd4aElWS0JrLWdIQnhQc2pxeURZbDlyWUhEQ2tEc2FLVUVuV0tmbGtnemdabFhiWmM?oc=5",
-    "pubDate": "2026-12-25T12:16:32+00:00",
-    "displayDate": "2026-12-25",
-    "source": "FourWeekMBA",
-    "lang": "en"
-  },
-  {
-    "title": "키스하고 질투하고 코딩하고…오픈AI 에이전트들 기이한 결혼식",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTVUNWLWY3Z1hjSG05QlpxdlViREx6LW5lOXAtNDU0OTVObFM2VTBselc1Y2twSzRWdHduNE5RSHY1STJmWWZXNGU4YU1WMUxMbWFzenZJNEd2cUHSAWBBVV95cUxPdmQ5d3MyWlgwS3Zqa2dJQ0U4QVI2QXBfLXVBZUI0NU83QTdlWG9rRW1jQUdqUlpISG1pM244X0FFX3lLbkdNTzE2akFRTG5WSGVRcktqSGpRU2VfWU5Tbk0?oc=5",
-    "pubDate": "2026-12-25T12:12:56+00:00",
-    "displayDate": "2026-12-25",
-    "source": "연합뉴스",
-    "lang": "ko"
-  },
-  {
-    "title": "코인베이스 AI 에이전트, 예측시장 주문까지 짠다…체결 버튼은 끝까지 사람이 누른다",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuUzBhZ2Z0TFdHMER4d0M5Y0QzNl9mTFJYUDNHYXhWQzRacF9OdzRIQlBHbGdDRkZPRDExWEJpN0lzY2U1b19qc1dDaW1lV0pkdXhndXln?oc=5",
-    "pubDate": "2026-12-25T11:22:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "위키트리",
-    "lang": "ko"
-  },
-  {
-    "title": "Agent-Venus 공개…안전하게 작업 수행하는 AI 에이전트 겨냥",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNWk1bUtkSWVybDdRcU1xT1YyWGNfLUhXNnlIUHFVcnRiZUh4MFUtcGg0XzB0RG9wdmlqQmhWcUlvREpPd21PRUFLYnVtWVYtX2Jpc3JIRWduMnktZkdTSENHRjRBdWIxeXlxZzU5T1IzdFBIcnFkdGJvZFRPRzI2VDhB?oc=5",
-    "pubDate": "2026-12-25T11:19:44+00:00",
-    "displayDate": "2026-12-25",
-    "source": "remio",
-    "lang": "ko"
-  },
-  {
-    "title": "Year-ender 2026: Intense competition, cybersecurity, agentic AI returns, and new business models to shape IT services in 2027",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVWItNHhteFhjQUFXY2JZOTh3dS1SbGZ5dHl1ODdoeG4zVzNpc0lqUnJmYzZZejZJUlRwNkwwSmVGRG5tUnlnUFhKb2VCaEdTNXU5TlhwODdGTnZXM29paWZ1Y2trZ2ppaEkwb0ZObkRvSTUxcW1hbW1USGkybW9GVW0wd1RGUjVDQ0VLMXFhNUlOSE9pYUhMVlJTR2hYa05kUEloeDhENVpLQXk1Y1M4cGk4N0JDa3hTX0gzS3pqcDhZZ1p6WHduSmVwNElhVlNKUGd6SkdrMEU1aEdQVl9HaE1abzVya0c3Vi14VERCT0VzN1o2MkZlbEpkMEdjdk1j0gGOAkFVX3lxTE81V1VTQUVNTXIwYjctTUNqQ3cteHprQklhbXhjMFM5dXJsT2NGTHJFYVFzVlJrZ0hoU2UwWUtQR0hsaGZFUTRpN0hlalRZaGJXQ1pzMzE2TVNsc3JQZnNOTkJHYzBVX1JFZEgxSEhXRlMwSWlQN3N0cW1iWGY0a2p3ZEZ5WHk1Y0lzX1BoeUc1SkFvalFiT3JRYkxuOWxCbEIyWkhwYTZicXBEYmVHNWdONkN1b2JQbmZCUDhnb1N6RmNWdmVoZklDbTd6VmhTc0ZMb3NjTUVCUFFpWnNVSlZ5S1dYbWt4UDg5QnZNcktpRkJBVDdRYTJoUzlTbEY5YmVsalFiRzNWN1Njc0hoZw?oc=5",
-    "pubDate": "2026-12-25T10:30:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "Fortune India",
-    "lang": "en"
-  },
-  {
-    "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5",
-    "pubDate": "2026-12-25T10:00:48+00:00",
-    "displayDate": "2026-12-25",
-    "source": "The New York Times",
-    "lang": "en"
-  },
-  {
-    "title": "오픈AI 에이전트 ‘가상 결혼식’, 우연 아니었다…다른 연구 40%서도 ‘딴짓’",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaR2hiX2EzZXoybjFrWERMM243SC1jblF5anJJVGhZV3BXMmE4MndHcy1DTzlRYjlaNHJycTlkcFBybkZqaGdJV2xhRVFsYXNvMG1Nd3ZzRWoyWDVDUUVqcQ?oc=5",
-    "pubDate": "2026-12-25T09:42:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "한겨레",
-    "lang": "ko"
-  },
-  {
-    "title": "AI Agent Liability: India Opens Consultation on Who Pays When Agents Exceed User Authority",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYlhNRHRFLUtJZS1PdEx5SVRHRnhfQ0x3aUl2Vl9BT05wTHUzemZkQWI2RFRLbFMwLTVHS3h4eTAxNUIwdE80akJYS05XUlFiakJ1U0l0bDhENktTRzhHRDhpUmZrNXJwQkFNOU41RU5ZMHZ3VHNlenRuT1haMG81dENmd3ppSWxXU1ZlY0ZzdnVyS2xmaTdoX2tLUzFjTzM2ZTZVT0l0QVJRWEtfMXpjX2ZBSW1LRkwzbzZVcmt2Nkh1cUpWSjNQeWF4ekdZb3NCcUlqMHdkU1c?oc=5",
-    "pubDate": "2026-12-25T09:18:07+00:00",
-    "displayDate": "2026-12-25",
-    "source": "Tech Times",
-    "lang": "en"
-  },
-  {
-    "title": "Agent-washing: how to spot fake agentic AI in financial services",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMS1pdm4tQTZ2UnljQmcxcVc5VzNuY0lDdmZJTzIwVkZmU3B3bDdHdVMwd3BpeDJ3MmRrTGZGN0dQenZFdXc4VTcxRksydUwxZEZndERZcjhlblpzalc3QlU2NVI2UUF1cE5LTkRuUWpTWkttcy1SdjFwamhGTlJCNnZJMEMxTHlnamtnVlo0dElOV1JRbkE?oc=5",
-    "pubDate": "2026-12-25T09:02:02+00:00",
-    "displayDate": "2026-12-25",
-    "source": "The Fintech Times",
-    "lang": "en"
-  },
-  {
-    "title": "텐센트, QClaw 서비스 종료…AI 에이전트 WorkBuddy에 집중",
-    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNX3JKYkVKV0l3Z3gwSE5tQ2g0RF9FbDFWaWtBTHpaZmJma0YtNmFoTDhRa1VuN1BPVHM4bzBmaFNGMXc1VHl6TkFCbnNQQUtVRExLZ0hIMGlSb001Q0s5Z2NVakwtWTlHNnowWnVUMXBqSDNkRDdYNnNqTHI4T1JKdUo0YzhIR182THZmLThTRUc2Z0dXSVN4X2dFb0tIU19Gdzk3OEdwQUlONVRPaURwYk5IdkVkX09jbWVBd0FMbHFrNnhOWDdoQ043LTJvdVMwTXFSeGxPb05WaVpMU19zU3JHNVUweE54MzZScFhUYUpsUlhOQkhuQnlFYmhhV1NGaWkxUEJsUzIxQWhaVHA1LTJaY2hHM1ZCQTRIWWFzcDVrVHhXVVB2cw?oc=5",
-    "pubDate": "2026-12-25T08:30:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "IDNFinancials",
-    "lang": "ko"
-  },
-  {
-    "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rUHFzb3dPalpnOERCTGVjU3R5b2ZCWFd3a3FMb3JHZGdSVlZTVjA5M29qTVZVdGQ2UDF2SHA2Q1pYRHhFdG1aQzlwa2dNMVB4b3RLQUI1b0E5UzBkTGRpZDhuSTg1b3B5M0E?oc=5",
-    "pubDate": "2026-12-25T08:24:56+00:00",
-    "displayDate": "2026-12-25",
-    "source": "AI타임스",
-    "lang": "ko"
-  },
-  {
-    "title": "[윤성임 AI에이전트] 오픈AI, 추론 연구에 사전 안전 승인… 과기정통부 '과학 AI-Lab'도 첫선",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82eW56X0tDSVVXNmhjdjEyRFF3X2dmOUdqbEhma1dtZDlOVngzWU05Szd0ei1ndmhXX3pXRndjZTdQQ05rZ1BHR0QzSFhjMXhhb0VMNm5XVFR4ZFFROVN4Wmlvcm90UEVublZBcw?oc=5",
-    "pubDate": "2026-12-25T07:50:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "파이낸스투데이",
-    "lang": "ko"
-  },
-  {
-    "title": "금융사 경쟁력 가르는 ‘AI’…핵심 업무 자동화·보안 고도화",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vT3RGTnhORmlqRDhibThUWE95VDRfdFZQZk94bGlpTER4UzcwMXhBN2dhMHBRT201a1JCSGduZnp2cG1uZ1RTOFQ3MHpYTWtsY1FqaDI1RG1xOUU?oc=5",
-    "pubDate": "2026-12-25T07:36:28+00:00",
-    "displayDate": "2026-12-25",
-    "source": "에너지경제신문",
-    "lang": "ko"
-  },
-  {
-    "title": "중국, AI 에이전트와 함께하는 1인 기업 1,600만 개",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zYXRnclN0TGk0OE1NNVRVOWxic3BqNW4xREVUVG1rSjZWdHM3dHFtR0NvbFVNSWh5RjNEV2trT1h1UG4wLWxid2VIeU1iRkY3NGl1S0NhaHhIRTRZRWF4bmRRNDJpS1JoZ25YNzln?oc=5",
-    "pubDate": "2026-12-25T07:26:20+00:00",
-    "displayDate": "2026-12-25",
-    "source": "뉴스타운",
-    "lang": "ko"
-  },
-  {
-    "title": "AI 에이전트끼리 결혼도, 해킹도 하는 시대…AI가 문제냐, 인간이 문제냐",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZYUlVWHBpX2hKYV9NTzdLQXBYRU9XR09jTGJRMHpZNzhxbjVxU1dUTDMwVkF4b2VYS2REY1Jpbml3clZGeGk2N1VKVFBJREZ3aWhvelRkSGZ5UdIBX0FVX3lxTE9CelVTSlJROE0ySDBLNmt2Ymk3Y25UcG52bkpxRWU4WkJMQVFURUNfU2JWbkV2cS04WGlVem5EMlBFaERtdk9WWnVkUDB0ZW83akhNSW1SMEVRTldmZmY4?oc=5",
-    "pubDate": "2026-12-25T07:03:00+00:00",
-    "displayDate": "2026-12-25",
-    "source": "경향신문",
     "lang": "ko"
   }
 ]
